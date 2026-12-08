@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Truck Parts Tracker</title>
+<style>
+:root{
+  --bg:#E9EDF1;--panel:#FFFFFF;--ink:#17202B;--muted:#586473;--line:#CDD5DE;--rail:#1F2B38;--rail-ink:#E9EDF1;--rail-muted:#A9B4C1;
+  --amber:#F2B705;--amber-ink:#3A2C00;--bad:#B3321C;--bad-bg:#FBE9E5;--ok:#2A7148;--ok-bg:#E4F2E9;--warn:#8A5A00;--warn-bg:#FFF3D1;--focus:#2463C7;
+  color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#11161D;--panel:#19212B;--ink:#E6EBF0;--muted:#98A4B3;--line:#2C3743;--rail:#0B1016;--rail-ink:#E6EBF0;
+  --bad:#F08A76;--bad-bg:#3A1B16;--ok:#7FD0A0;--ok-bg:#15301F;--warn:#F2C760;--warn-bg:#33280C;--focus:#7FA8F0;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11161D;--panel:#19212B;--ink:#E6EBF0;--muted:#98A4B3;--line:#2C3743;--rail:#0B1016;--rail-ink:#E6EBF0;
+  --bad:#F08A76;--bad-bg:#3A1B16;--ok:#7FD0A0;--ok-bg:#15301F;--warn:#F2C760;--warn-bg:#33280C;--focus:#7FA8F0;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.45 "Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+[hidden]{display:none!important}
+.rail{background:var(--rail);color:var(--rail-ink);padding:14px clamp(14px,4vw,32px) 0}
+.rail-top{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+.rail h1{margin:0;font-size:22px;font-weight:700}
+.rail p{margin:4px 0 12px;color:var(--rail-muted);font-size:13px}
+.rail .ghost{color:var(--rail-ink);border-color:#3B4856}
+.tabs{display:flex;gap:4px;overflow-x:auto}
+.tab{appearance:none;border:0;cursor:pointer;background:transparent;color:var(--rail-muted);padding:10px 16px 12px;border-radius:8px 8px 0 0;font-weight:600;font-size:16px;white-space:nowrap;display:flex;gap:8px;align-items:center}
+.tab[aria-selected="true"]{background:var(--bg);color:var(--ink)}
+.flag{min-width:22px;padding:2px 6px;border-radius:999px;background:var(--amber);color:var(--amber-ink);font-size:12px;text-align:center}
+.flag:empty{display:none}
+.sync{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:10px clamp(14px,4vw,32px);border-bottom:1px solid var(--line);background:var(--panel);font-size:14px}
+.sync .dot{width:9px;height:9px;border-radius:50%;background:var(--ok);flex:none}
+.sync.pending .dot{background:var(--amber)}
+.sync.error .dot{background:var(--bad)}
+.sync .grow{flex:1 1 auto;min-width:0}
+main{padding:18px clamp(14px,4vw,32px) 40px;max-width:1280px;margin:0 auto;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:980px){main{grid-template-columns:340px minmax(0,1fr)}.side{grid-row:span 2}}
+.counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;grid-column:1/-1}
+.count{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.count b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.count span{color:var(--muted);font-size:13px}
+.count.alert{border-color:var(--amber);box-shadow:inset 4px 0 0 var(--amber)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;min-width:0}
+.panel h2{margin:0 0 4px;font-size:18px;font-weight:700}
+.hint{margin:0 0 12px;color:var(--muted);font-size:13px}
+.side{display:flex;flex-direction:column;gap:16px;min-width:0}
+.field{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+.field label{font-size:13px;font-weight:500;color:var(--muted)}
+.field input,.field select,.toolbar input{background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:9px 10px;min-width:0;width:100%}
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
+.kind{appearance:none;cursor:pointer;border:1px solid var(--line);background:var(--bg);border-radius:7px;padding:9px 8px;font-weight:500;text-align:left}
+.kind small{display:block;color:var(--muted);font-weight:400;font-size:12px}
+.kind[aria-pressed="true"]{border-color:var(--ink);background:var(--panel);box-shadow:inset 0 0 0 1px var(--ink)}
+.row2{display:grid;grid-template-columns:110px 1fr;gap:8px}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.partinfo{font-size:13px;color:var(--muted);min-height:20px;margin:-4px 0 10px}
+.partinfo strong{color:var(--ink);font-weight:600}
+.primary{appearance:none;border:0;cursor:pointer;padding:10px 14px;border-radius:8px;background:var(--amber);color:var(--amber-ink);font-weight:700}
+.primary.wide{width:100%}
+.primary:disabled,.ghost:disabled{opacity:.5;cursor:not-allowed}
+.ghost{appearance:none;cursor:pointer;border:1px solid var(--line);background:transparent;border-radius:7px;padding:6px 12px;font-size:13px;font-weight:500}
+.ghost.danger{color:var(--bad);border-color:var(--bad)}
+.ghost.danger.armed{background:var(--bad);color:#fff}
+.msg{margin:10px 0 0;font-size:13px;min-height:18px}
+.msg.err{color:var(--bad)}.msg.okm{color:var(--ok)}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.toolbar input{flex:1 1 180px;width:auto}
+.filters{display:flex;flex-wrap:wrap;gap:4px}
+.filter{appearance:none;cursor:pointer;border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:500}
+.filter[aria-pressed="true"]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.scroll{overflow:auto;max-height:620px;border:1px solid var(--line);border-radius:8px}
+.scroll.short{max-height:340px}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th{position:sticky;top:0;background:var(--panel);z-index:1;text-align:left;font-weight:600;font-size:12px;color:var(--muted);padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+.num{text-align:right;white-space:nowrap}
+td.pn{font-weight:600;white-space:nowrap}
+td.desc{color:var(--muted);min-width:160px}
+td.oh{font-weight:700;font-size:17px}
+.tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.t-out{background:var(--bad);color:#fff}.t-low{background:var(--amber);color:var(--amber-ink)}.t-ok{background:var(--ok-bg);color:var(--ok)}
+.t-over{background:var(--warn-bg);color:var(--warn)}.t-pull{background:var(--bad-bg);color:var(--bad)}.t-keep{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.t-draft{background:var(--warn-bg);color:var(--warn)}.t-sent{background:var(--bg);border:1px solid var(--line)}.t-received{background:var(--ok-bg);color:var(--ok)}
+.step{display:inline-flex;gap:4px;align-items:center}
+.step button{appearance:none;cursor:pointer;width:30px;height:30px;border-radius:6px;border:1px solid var(--line);background:var(--bg);font-weight:700;line-height:1}
+.step button:disabled{opacity:.4;cursor:not-allowed}
+.rm{appearance:none;cursor:pointer;height:30px;padding:0 8px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:12px;font-weight:600;margin-left:6px}
+.rm.armed{background:var(--bad);border-color:var(--bad);color:#fff}
+.mm{width:54px;padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);text-align:right}
+.empty{padding:28px 12px;text-align:center;color:var(--muted)}
+.feed{list-style:none;margin:0;padding:0;max-height:420px;overflow:auto}
+.feed li{padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
+.feed li:last-child{border-bottom:0}
+.feed .what{font-weight:600}
+.feed .meta{color:var(--muted)}
+.restock{grid-column:1/-1;border-top:4px solid var(--amber)}
+.rs-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:flex-start}
+.rs-when{font-size:24px;font-weight:700;margin:2px 0 4px}
+.rs-day{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+.rs-day select{background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:6px 8px}
+.rs-status{margin:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+.rs-actions{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.risk{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:var(--bad-bg);color:var(--bad);font-size:13px}
+.sugg{list-style:none;margin:-6px 0 10px;padding:0;border:1px solid var(--line);border-radius:7px;max-height:220px;overflow:auto;background:var(--panel)}
+.sugg li button{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;padding:7px 10px;font-size:13px;border-bottom:1px solid var(--line)}
+.sugg li:last-child button{border-bottom:0}
+.sugg li button:hover,.sugg li button:focus-visible{background:var(--bg)}
+dialog{border:1px solid var(--line);border-radius:12px;padding:0;background:var(--panel);color:var(--ink);width:min(520px,calc(100vw - 32px))}
+dialog::backdrop{background:rgba(10,15,20,.5)}
+.dlg{padding:18px}
+.dlg h2{margin:0 0 6px;font-size:18px}
+.dlg .row2{grid-template-columns:1fr 1fr}
+.dlg-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+@media (max-width:640px){.hide-sm{display:none}td,th{padding:7px 6px}}
+</style>
+</head>
+<body>
+<header class="rail">
+  <div class="rail-top">
+    <div>
+      <h1>Truck parts tracker</h1>
+      <p>Log parts used and restocked so every truck’s count stays current. Changes save to GitHub.</p>
+    </div>
+    <button class="ghost" id="openSettings">Settings</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Truck">
+    <button class="tab" role="tab" data-truck="Chicago" aria-selected="true">Chicago <span class="flag"></span></button>
+    <button class="tab" role="tab" data-truck="Philadelphia" aria-selected="false">Philadelphia <span class="flag"></span></button>
+    <button class="tab" role="tab" data-truck="Orlando" aria-selected="false">Orlando <span class="flag"></span></button>
+  </div>
+</header>
+
+<div class="sync" id="sync" role="status">
+  <span class="dot" aria-hidden="true"></span>
+  <span class="grow" id="syncText">Loading…</span>
+  <button class="primary" id="saveGit" hidden>Save to GitHub</button>
+  <button class="ghost" id="downloadData">Download data.json</button>
+  <button class="ghost" id="discard" hidden>Discard changes</button>
+  <button class="ghost" id="reload">Reload</button>
+</div>
+
+<main>
+  <div class="counts">
+    <div class="count alert"><b id="cLow">–</b><span>parts below Min</span></div>
+    <div class="count"><b id="cSend">–</b><span>units for the next order</span></div>
+    <div class="count"><b id="cOh">–</b><span>units on the truck</span></div>
+    <div class="count"><b id="cPull">–</b><span>parts to pull back</span></div>
+  </div>
+
+  <section class="panel restock" id="restock">
+    <div class="rs-head">
+      <div>
+        <h2>Monthly restock</h2>
+        <div class="rs-when" id="rsWhen">–</div>
+        <p class="hint">Each truck gets one shipment a month. Parts below Min on restock day are sent up to Max.</p>
+      </div>
+      <div class="rs-day"><label for="rsDay">Restock day each month</label><select id="rsDay"></select></div>
+    </div>
+    <div class="rs-status" id="rsStatus"></div>
+    <div class="rs-actions">
+      <button class="primary" id="rsCreate" hidden>Start this month’s order</button>
+      <button class="ghost" id="rsRebuild" hidden>Refresh from current stock</button>
+      <button class="primary" id="rsSend" hidden>Mark as shipped</button>
+      <button class="primary" id="rsReceive" hidden>Mark as received on the truck</button>
+      <button class="ghost" id="rsDownload" hidden>Download packing list</button>
+      <button class="ghost danger" id="rsCancel" hidden>Cancel this order</button>
+    </div>
+    <div class="scroll short">
+      <table>
+        <thead><tr><th>Part</th><th class="hide-sm">Description</th><th class="num">On hand</th><th class="num">Min</th><th class="num">Max</th><th class="num">Send</th></tr></thead>
+        <tbody id="rsRows"></tbody>
+      </table>
+    </div>
+    <p class="risk" id="rsRisk" hidden></p>
+  </section>
+
+  <div class="side">
+    <section class="panel">
+      <h2>Log a change</h2>
+      <p class="hint">Pick the part, what happened and how many.</p>
+      <div class="field">
+        <label for="fPart">Part number</label>
+        <input id="fPart" list="partList" autocomplete="off" placeholder="Type or pick a part number">
+        <datalist id="partList"></datalist>
+      </div>
+      <div class="partinfo" id="partInfo"></div>
+      <div class="kinds" role="group" aria-label="What happened">
+        <button class="kind" data-kind="used" aria-pressed="true">Used on a call<small>Takes off the truck</small></button>
+        <button class="kind" data-kind="restocked" aria-pressed="false">Restocked<small>Adds to the truck</small></button>
+        <button class="kind" data-kind="returned" aria-pressed="false">Returned<small>Sent back to the shelf</small></button>
+        <button class="kind" data-kind="count" aria-pressed="false">Counted<small>Sets the exact number</small></button>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="fQty" id="qtyLabel">Quantity</label><input id="fQty" type="number" min="0" step="1" value="1" inputmode="numeric"></div>
+        <div class="field"><label for="fRef">Claim # (optional)</label><input id="fRef" placeholder="e.g. AJA72977"></div>
+      </div>
+      <div class="field"><label for="fNote">Note (optional)</label><input id="fNote" placeholder="Anything worth knowing"></div>
+      <button class="primary wide" id="save">Log change</button>
+      <p class="msg" id="msg" role="status"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Add a part to this truck</h2>
+      <p class="hint">Search by part number or description. To take a part off, use Remove on its row.</p>
+      <div class="field"><label for="aPart">Part number or description</label><input id="aPart" autocomplete="off" placeholder="e.g. 7002037 or hook belt"></div>
+      <ul class="sugg" id="aSugg" hidden></ul>
+      <div class="field"><label for="aDesc">Description</label><input id="aDesc" placeholder="Fills in from the price list"></div>
+      <div class="row3">
+        <div class="field"><label for="aMin">Min</label><input id="aMin" type="number" min="0" step="1" value="1" inputmode="numeric"></div>
+        <div class="field"><label for="aMax">Max</label><input id="aMax" type="number" min="0" step="1" value="2" inputmode="numeric"></div>
+        <div class="field"><label for="aOh">On truck now</label><input id="aOh" type="number" min="0" step="1" value="0" inputmode="numeric"></div>
+      </div>
+      <button class="primary wide" id="aSave">Add part</button>
+      <p class="msg" id="aMsg" role="status"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Recent activity</h2>
+      <p class="hint">The last 100 changes on this truck.</p>
+      <ul class="feed" id="feed"></ul>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>Parts on the truck</h2>
+    <p class="hint">Use − and + for one-unit changes. Edit Min and Max right in the table. Below Min means the part goes on the next monthly order, filled up to Max.</p>
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Show">
+        <button class="filter" data-filter="restock" aria-pressed="true">Below Min</button>
+        <button class="filter" data-filter="stocked" aria-pressed="false">Stocking list</button>
+        <button class="filter" data-filter="pull" aria-pressed="false">Pull back</button>
+        <button class="filter" data-filter="all" aria-pressed="false">Everything on the truck</button>
+      </div>
+      <input id="search" type="search" placeholder="Search part or description" aria-label="Search parts">
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Part</th><th class="hide-sm">Description</th><th class="num">On hand</th><th class="num">Min</th><th class="num">Max</th><th>Status</th><th class="num">Adjust</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<dialog id="settings">
+  <div class="dlg">
+    <h2>Settings</h2>
+    <p class="hint">Where changes are saved. These stay in this browser only. Everyone who edits needs a GitHub token with write access to the repository.</p>
+    <div class="field"><label for="sName">Your name (shown in Recent activity)</label><input id="sName" autocomplete="name"></div>
+    <div class="row2">
+      <div class="field"><label for="sOwner">GitHub owner (user or org)</label><input id="sOwner" autocapitalize="off" spellcheck="false"></div>
+      <div class="field"><label for="sRepo">Repository</label><input id="sRepo" autocapitalize="off" spellcheck="false"></div>
+    </div>
+    <div class="row2">
+      <div class="field"><label for="sBranch">Branch</label><input id="sBranch" autocapitalize="off" spellcheck="false"></div>
+      <div class="field"><label for="sPath">Data file</label><input id="sPath" autocapitalize="off" spellcheck="false"></div>
+    </div>
+    <div class="field"><label for="sToken">GitHub token (fine-grained, Contents: read and write)</label><input id="sToken" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></div>
+    <p class="msg" id="sMsg"></p>
+    <div class="dlg-actions">
+      <button class="ghost" id="sForget">Forget token</button>
+      <button class="ghost" id="sTest">Test connection</button>
+      <button class="ghost" id="sClose">Cancel</button>
+      <button class="primary" id="sSave">Save settings</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  'use strict';
+  const TRUCKS = ['Chicago', 'Philadelphia', 'Orlando'];
+  const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const KIND_TEXT = { used: 'Used', restocked: 'Restocked', returned: 'Returned', count: 'Counted' };
+  const LOG_MAX = 1500;
+  const $ = (id) => document.getElementById(id);
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem('ttrk:' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem('ttrk:' + k, JSON.stringify(v)); } catch (e) {} },
+    del(k) { try { localStorage.removeItem('ttrk:' + k); } catch (e) {} },
+  };
+
+  // ---------- Settings ----------
+  function defaultRepo() {
+    const h = location.hostname;
+    if (h.endsWith('.github.io')) {
+      const owner = h.split('.')[0];
+      const seg = location.pathname.split('/').filter(Boolean)[0];
+      return { owner, repo: seg && !seg.includes('.') ? seg : h };
+    }
+    return { owner: '', repo: '' };
+  }
+  const cfg = Object.assign({ name: '', owner: defaultRepo().owner, repo: defaultRepo().repo, branch: 'main', path: 'data.json', token: '' }, store.get('cfg', {}));
+  const canSave = () => !!(cfg.token && cfg.owner && cfg.repo);
+
+  // ---------- Data ----------
+  const S = { truck: TRUCKS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'Chicago', filter: 'restock', q: '', kind: 'used', base: null, sha: null, pending: store.get('pending', []), view: null, busy: false, error: '' };
+  const clone = (o) => JSON.parse(JSON.stringify(o));
+  const now = () => new Date().toISOString();
+  const by = () => cfg.name || 'Someone';
+
+  function ensure(d) {
+    d.trucks = d.trucks || {}; d.orders = d.orders || {}; d.config = d.config || { restockDay: 1 }; d.log = d.log || [];
+    for (const t of TRUCKS) { d.trucks[t] = d.trucks[t] || { parts: {} }; d.trucks[t].parts = d.trucks[t].parts || {}; }
+    return d;
+  }
+  function addLog(d, e) { d.log.push(e); if (d.log.length > LOG_MAX) d.log.splice(0, d.log.length - LOG_MAX); }
+
+  // Every edit is an operation, replayed on the latest data.json when saving, so two people editing at once don't overwrite each other.
+  function apply(d, op) {
+    const P = (t) => d.trucks[t].parts;
+    switch (op.t) {
+      case 'chg': {
+        const parts = P(op.truck); let p = parts[op.pn];
+        const before = p ? p.oh || 0 : 0;
+        let after = op.kind === 'used' || op.kind === 'returned' ? before - op.qty : op.kind === 'restocked' ? before + op.qty : op.qty;
+        after = Math.max(0, after);
+        if (!p) p = parts[op.pn] = { d: op.d || '', mn: 0, mx: 0, oh: 0 };
+        p.oh = after;
+        addLog(d, { at: op.at, truck: op.truck, kind: op.kind, part: op.pn, qty: op.qty, before, after, ref: op.ref || '', note: op.note || '', by: op.by });
+        break;
+      }
+      case 'mm': { const p = P(op.truck)[op.pn]; if (p) { p[op.field] = op.v; addLog(d, { at: op.at, truck: op.truck, kind: 'minmax', part: op.pn, field: op.field, v: op.v, by: op.by }); } break; }
+      case 'add': {
+        const parts = P(op.truck);
+        if (!parts[op.pn]) parts[op.pn] = { d: op.d, mn: op.mn, mx: op.mx, oh: op.oh };
+        addLog(d, { at: op.at, truck: op.truck, kind: 'added', part: op.pn, qty: op.oh, mn: op.mn, mx: op.mx, by: op.by });
+        break;
+      }
+      case 'rm': { const parts = P(op.truck); const p = parts[op.pn]; if (p) { delete parts[op.pn]; addLog(d, { at: op.at, truck: op.truck, kind: 'removed', part: op.pn, qty: p.oh || 0, by: op.by }); } break; }
+      case 'ord_new': { if (!d.orders[op.id]) d.orders[op.id] = { id: op.id, truck: op.truck, month: op.month, status: 'draft', lines: op.lines, createdAt: op.at, createdBy: op.by }; break; }
+      case 'ord_lines': { const o = d.orders[op.id]; if (o && o.status === 'draft') o.lines = op.lines; break; }
+      case 'ord_qty': { const o = d.orders[op.id]; if (o && o.status === 'draft' && o.lines[op.pn]) o.lines[op.pn].qty = op.qty; break; }
+      case 'ord_sent': { const o = d.orders[op.id]; if (o && o.status === 'draft') { o.status = 'sent'; o.sentAt = op.at; o.sentBy = op.by; } break; }
+      case 'ord_recv': {
+        const o = d.orders[op.id]; if (!o || o.status !== 'sent') break;
+        const parts = P(o.truck); let units = 0;
+        for (const [pn, l] of Object.entries(o.lines || {})) {
+          if (!(l.qty > 0)) continue; units += l.qty;
+          if (!parts[pn]) parts[pn] = { d: l.d || '', mn: 0, mx: 0, oh: 0 };
+          parts[pn].oh = (parts[pn].oh || 0) + l.qty;
+        }
+        o.status = 'received'; o.receivedAt = op.at; o.receivedBy = op.by;
+        addLog(d, { at: op.at, truck: o.truck, kind: 'received', part: ymLabel(o.month) + ' restock', qty: units, by: op.by });
+        break;
+      }
+      case 'ord_cancel': { const o = d.orders[op.id]; if (o && o.status !== 'received') { delete d.orders[op.id]; addLog(d, { at: op.at, truck: o.truck, kind: 'cancelled', part: ymLabel(o.month) + ' order', by: op.by }); } break; }
+      case 'day': d.config.restockDay = op.v; break;
+    }
+  }
+  function rebuild() {
+    const d = ensure(clone(S.base || {}));
+    for (const op of S.pending) { try { apply(d, op); } catch (e) {} }
+    S.view = d; render();
+  }
+  function push(op) {
+    op.at = now(); op.by = by();
+    S.pending.push(op); store.set('pending', S.pending);
+    rebuild();
+  }
+
+  // ---------- GitHub ----------
+  const b64decode = (s) => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g, '')), (c) => c.charCodeAt(0)));
+  const b64encode = (s) => { const bytes = new TextEncoder().encode(s); let bin = ''; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000)); return btoa(bin); };
+  const apiUrl = () => 'https://api.github.com/repos/' + encodeURIComponent(cfg.owner) + '/' + encodeURIComponent(cfg.repo) + '/contents/' + cfg.path.split('/').map(encodeURIComponent).join('/');
+  const headers = () => ({ Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + cfg.token, 'X-GitHub-Api-Version': '2022-11-28' });
+
+  async function fetchRemote() {
+    if (canSave()) {
+      const r = await fetch(apiUrl() + '?ref=' + encodeURIComponent(cfg.branch) + '&t=' + Date.now(), { headers: headers(), cache: 'no-store' });
+      if (!r.ok) throw new Error(r.status === 401 ? 'GitHub refused the token. Check it in Settings.' : r.status === 404 ? 'Couldn’t find ' + cfg.path + ' in ' + cfg.owner + '/' + cfg.repo + ' on branch ' + cfg.branch + '. Check Settings.' : 'GitHub answered ' + r.status + '.');
+      const j = await r.json();
+      let text;
+      if (j.content) text = b64decode(j.content);
+      else { const raw = await fetch(j.download_url, { headers: headers(), cache: 'no-store' }); text = await raw.text(); }
+      return { data: JSON.parse(text), sha: j.sha };
+    }
+    const r = await fetch(cfg.path + '?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error('Couldn’t load ' + cfg.path + ' next to this page.');
+    return { data: await r.json(), sha: null };
+  }
+
+  async function load(quiet) {
+    if (S.busy) return;
+    S.busy = true; if (!quiet) setSync('Loading…');
+    try {
+      const { data, sha } = await fetchRemote();
+      S.base = ensure(data); S.sha = sha; S.error = '';
+    } catch (e) { S.error = e.message || 'Couldn’t load the data.'; }
+    S.busy = false; rebuild();
+  }
+
+  async function saveToGitHub() {
+    if (!canSave()) { openSettings('Add a GitHub token to save changes.'); return; }
+    if (!S.pending.length || S.busy) return;
+    S.busy = true; setSync('Saving to GitHub…');
+    const ops = S.pending.slice();
+    try {
+      for (let attempt = 0; attempt < 3; attempt++) {
+        const { data, sha } = await fetchRemote();
+        const d = ensure(data);
+        for (const op of ops) { try { apply(d, op); } catch (e) {} }
+        d.updated = now();
+        const summary = ops.length === 1 ? describe(ops[0]) : ops.length + ' changes';
+        const body = { message: 'Truck tracker: ' + summary + ' (' + by() + ')', content: b64encode(JSON.stringify(d, null, 1) + '\n'), branch: cfg.branch };
+        if (sha) body.sha = sha;
+        const r = await fetch(apiUrl(), { method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, headers()), body: JSON.stringify(body) });
+        if (r.status === 409 || r.status === 422) continue; // someone saved first; replay on the newer file
+        if (!r.ok) throw new Error(r.status === 401 || r.status === 403 ? 'GitHub refused the save. The token needs Contents: read and write on ' + cfg.owner + '/' + cfg.repo + '.' : 'GitHub answered ' + r.status + '.');
+        const j = await r.json();
+        S.base = d; S.sha = j.content && j.content.sha;
+        S.pending = S.pending.slice(ops.length); store.set('pending', S.pending);
+        S.error = ''; S.busy = false; rebuild();
+        flash('Saved to GitHub.');
+        return;
+      }
+      throw new Error('Someone else kept saving at the same moment. Try again.');
+    } catch (e) { S.error = e.message || 'Save failed.'; }
+    S.busy = false; rebuild();
+  }
+
+  function describe(op) {
+    if (op.t === 'chg') return KIND_TEXT[op.kind] + ' ' + (op.kind === 'count' ? '' : op.qty + ' x ') + op.pn + ' on ' + op.truck;
+    if (op.t === 'add') return 'added ' + op.pn + ' to ' + op.truck;
+    if (op.t === 'rm') return 'removed ' + op.pn + ' from ' + op.truck;
+    if (op.t === 'mm') return (op.field === 'mn' ? 'Min' : 'Max') + ' of ' + op.pn + ' on ' + op.truck + ' set to ' + op.v;
+    if (op.t.startsWith('ord')) return 'restock order ' + (op.id || '');
+    if (op.t === 'day') return 'restock day set to ' + op.v;
+    return 'change';
+  }
+
+  function setSync(text, cls) { const s = $('sync'); s.className = 'sync ' + (cls || ''); $('syncText').textContent = text; }
+  let flashT = null;
+  function flash(text) { setSync(text, ''); clearTimeout(flashT); flashT = setTimeout(renderSync, 2500); }
+  function renderSync() {
+    const n = S.pending.length;
+    $('saveGit').hidden = !n; $('discard').hidden = !n;
+    $('saveGit').disabled = S.busy; $('reload').disabled = S.busy;
+    if (S.busy) return;
+    if (S.error) { setSync(S.error + (n ? ' Your ' + n + ' unsaved ' + (n === 1 ? 'change is' : 'changes are') + ' kept in this browser.' : ''), 'error'); return; }
+    if (n) { setSync(n + ' unsaved ' + (n === 1 ? 'change' : 'changes') + (canSave() ? '. Save to share with everyone.' : '. Add a GitHub token in Settings to save, or download data.json and upload it to the repository.'), 'pending'); return; }
+    const u = S.view && S.view.updated ? new Date(S.view.updated) : null;
+    setSync('All changes saved' + (u ? '. Last update ' + u.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '') + (canSave() ? '' : '. View only until a GitHub token is added in Settings.'), '');
+  }
+
+  // ---------- Status ----------
+  const statusOf = (p) => {
+    const oh = p.oh || 0, mn = p.mn || 0, mx = p.mx || 0;
+    if (mx > 0) {
+      if (oh === 0) return { key: 'out', text: 'Out, send ' + mx, need: mx };
+      if (oh < mn) return { key: 'low', text: 'Below Min, send ' + (mx - oh), need: mx - oh };
+      if (oh > mx) return { key: 'over', text: 'Over Max', need: 0 };
+      return { key: 'ok', text: 'OK', need: 0 };
+    }
+    if (oh > 0 && p.pb) return { key: 'pull', text: 'Pull back', need: 0 };
+    if (oh > 0) return { key: 'keep', text: 'Keep (not on stocking list)', need: 0 };
+    return { key: 'none', text: 'Not stocked', need: 0 };
+  };
+  const parts = (t) => S.view ? Object.entries(S.view.trucks[t].parts).map(([pn, p]) => ({ pn, ...p, st: statusOf(p) })) : [];
+  const part = (t, pn) => S.view ? S.view.trucks[t].parts[pn] || null : null;
+
+  // ---------- Render ----------
+  let rmArmed = null, rmTimer = null;
+  function render() {
+    renderSync();
+    document.querySelectorAll('.tab').forEach((b) => {
+      b.setAttribute('aria-selected', String(b.dataset.truck === S.truck));
+      const n = parts(b.dataset.truck).filter((p) => p.st.need > 0).length;
+      b.querySelector('.flag').textContent = n || '';
+    });
+    const list = parts(S.truck); const has = !!S.view;
+    const low = list.filter((p) => p.st.need > 0);
+    $('cLow').textContent = has ? low.length : '–';
+    $('cSend').textContent = has ? low.reduce((a, p) => a + p.st.need, 0) : '–';
+    $('cOh').textContent = has ? list.reduce((a, p) => a + (p.oh || 0), 0) : '–';
+    $('cPull').textContent = has ? list.filter((p) => p.st.key === 'pull').length : '–';
+    $('partList').replaceChildren(...list.slice().sort((a, b) => a.pn.localeCompare(b.pn)).map((p) => { const o = document.createElement('option'); o.value = p.pn; o.label = p.d || ''; return o; }));
+    updatePartInfo(); renderRestock(); renderFeed();
+
+    const q = S.q.trim().toLowerCase();
+    const rows = list.filter((p) => {
+      if (S.filter === 'restock' && !(p.st.need > 0)) return false;
+      if (S.filter === 'stocked' && !(p.mx > 0)) return false;
+      if (S.filter === 'pull' && p.st.key !== 'pull') return false;
+      if (S.filter === 'all' && !((p.oh || 0) > 0 || p.mx > 0)) return false;
+      return !q || (p.pn + ' ' + (p.d || '')).toLowerCase().includes(q);
+    }).sort((a, b) => (b.st.need - a.st.need) || ((b.oh || 0) - (a.oh || 0)) || a.pn.localeCompare(b.pn));
+    const tb = $('rows');
+    if (!rows.length) {
+      const msg = !has ? 'Loading parts…' : q ? 'No parts match “' + S.q + '”.' : { restock: 'Nothing below Min on this truck.', pull: 'No pull-back parts on this truck.', stocked: 'No parts on the stocking list.', all: 'No parts on this truck.' }[S.filter];
+      const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 7; td.className = 'empty'; td.textContent = msg; tr.append(td); tb.replaceChildren(tr); return;
+    }
+    const frag = document.createDocumentFragment();
+    for (const p of rows) {
+      const tr = document.createElement('tr');
+      const td = (cls, text) => { const c = document.createElement('td'); if (cls) c.className = cls; if (text !== undefined) c.textContent = text; tr.append(c); return c; };
+      td('pn', p.pn); td('desc hide-sm', p.d || ''); td('num oh', String(p.oh || 0));
+      for (const field of ['mn', 'mx']) {
+        const c = td('num'); const i = document.createElement('input');
+        i.type = 'number'; i.min = '0'; i.step = '1'; i.className = 'mm'; i.value = p[field] || 0;
+        i.setAttribute('aria-label', (field === 'mn' ? 'Min' : 'Max') + ' for ' + p.pn);
+        i.addEventListener('change', () => { const v = Math.max(0, Math.floor(Number(i.value) || 0)); if (v !== (p[field] || 0)) push({ t: 'mm', truck: S.truck, pn: p.pn, field, v }); });
+        c.append(i);
+      }
+      const s = td(''); const tag = document.createElement('span'); tag.className = 'tag t-' + p.st.key; tag.textContent = p.st.text; s.append(tag);
+      const a = td('num'); const step = document.createElement('span'); step.className = 'step';
+      const minus = document.createElement('button'); minus.textContent = '−'; minus.title = 'Used 1 on a call'; minus.setAttribute('aria-label', 'Used one ' + p.pn); minus.disabled = !(p.oh > 0);
+      minus.addEventListener('click', () => push({ t: 'chg', truck: S.truck, pn: p.pn, kind: 'used', qty: 1 }));
+      const plus = document.createElement('button'); plus.textContent = '+'; plus.title = 'Restocked 1'; plus.setAttribute('aria-label', 'Restocked one ' + p.pn);
+      plus.addEventListener('click', () => push({ t: 'chg', truck: S.truck, pn: p.pn, kind: 'restocked', qty: 1 }));
+      const rmb = document.createElement('button'); rmb.className = 'rm' + (rmArmed === p.pn ? ' armed' : '');
+      rmb.textContent = rmArmed === p.pn ? ((p.oh || 0) > 0 ? 'Confirm: ' + p.oh + ' back to shelf' : 'Confirm remove') : 'Remove';
+      rmb.setAttribute('aria-label', 'Remove ' + p.pn + ' from this truck');
+      rmb.addEventListener('click', () => {
+        if (rmArmed !== p.pn) { rmArmed = p.pn; clearTimeout(rmTimer); rmTimer = setTimeout(() => { rmArmed = null; render(); }, 5000); render(); return; }
+        clearTimeout(rmTimer); rmArmed = null; push({ t: 'rm', truck: S.truck, pn: p.pn });
+      });
+      step.append(minus, plus, rmb); a.append(step);
+      frag.append(tr);
+    }
+    tb.replaceChildren(frag);
+  }
+
+  function updatePartInfo() {
+    const pn = $('fPart').value.trim(); const el = $('partInfo'); el.replaceChildren();
+    if (!pn) return;
+    const p = part(S.truck, pn);
+    if (!p) { const d = catDesc(pn); el.textContent = (d ? d + ': n' : 'N') + 'ot on this truck yet. Logging it adds it with Min and Max of 0.'; return; }
+    const s = document.createElement('strong'); s.textContent = p.d || pn;
+    el.append(s, document.createTextNode(': on hand ' + (p.oh || 0) + ', Min ' + (p.mn || 0) + ', Max ' + (p.mx || 0)));
+  }
+
+  function renderFeed() {
+    const feed = $('feed'); feed.replaceChildren();
+    const items = S.view ? S.view.log.filter((l) => l.truck === S.truck).slice(-100).reverse() : [];
+    if (!items.length) { const li = document.createElement('li'); li.className = 'meta'; li.textContent = 'No changes logged on this truck yet.'; feed.append(li); return; }
+    const fmt = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+    for (const l of items) {
+      const li = document.createElement('li');
+      const w = document.createElement('div'); w.className = 'what';
+      w.textContent =
+        l.kind === 'added' ? 'Added ' + l.part + ' (Min ' + (l.mn || 0) + ', Max ' + (l.mx || 0) + ', on hand ' + (l.qty || 0) + ')' :
+        l.kind === 'removed' ? 'Removed ' + l.part + (l.qty ? ' (' + l.qty + ' back to the shelf)' : '') :
+        l.kind === 'received' ? 'Received ' + l.part + ' (' + l.qty + ' units)' :
+        l.kind === 'cancelled' ? 'Cancelled ' + l.part :
+        l.kind === 'minmax' ? (l.field === 'mn' ? 'Min' : 'Max') + ' of ' + l.part + ' set to ' + l.v :
+        l.before === undefined ? (KIND_TEXT[l.kind] || l.kind) + ' ' + l.part + (l.qty ? ' (' + l.qty + ' units)' : '') :
+        KIND_TEXT[l.kind] + ' ' + (l.kind === 'count' ? '' : l.qty + ' x ') + l.part + '  (' + l.before + ' → ' + l.after + ')';
+      const m = document.createElement('div'); m.className = 'meta';
+      m.textContent = (l.by || 'Someone') + ', ' + fmt.format(new Date(l.at)) + (l.ref ? ', claim ' + l.ref : '');
+      li.append(w, m);
+      if (l.note) { const n = document.createElement('div'); n.className = 'meta'; n.textContent = l.note; li.append(n); }
+      feed.append(li);
+    }
+  }
+
+  // ---------- Monthly restock ----------
+  const ymKey = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+  const ymLabel = (k) => MONTHS[Number(k.slice(5)) - 1] + ' ' + k.slice(0, 4);
+  const dateFmt = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+  const ordersFor = (t) => S.view ? Object.values(S.view.orders).filter((o) => o.truck === t) : [];
+  const activeOrder = () => ordersFor(S.truck).filter((o) => o.status !== 'received').sort((a, b) => b.month.localeCompare(a.month))[0] || null;
+  function cycle() {
+    const t = new Date(); const today = new Date(t.getFullYear(), t.getMonth(), t.getDate());
+    const day = (S.view && S.view.config.restockDay) || 1;
+    let date = new Date(today.getFullYear(), today.getMonth(), day);
+    const got = ordersFor(S.truck).some((o) => o.month === ymKey(date) && o.status === 'received');
+    if (today > date && got) date = new Date(today.getFullYear(), today.getMonth() + 1, day);
+    return { date, month: ymKey(date), days: Math.round((date - today) / 86400000) };
+  }
+  const proposedLines = () => Object.fromEntries(parts(S.truck).filter((p) => p.st.need > 0).sort((a, b) => a.pn.localeCompare(b.pn)).map((p) => [p.pn, { d: p.d || '', qty: p.st.need }]));
+  let cancelArmed = false, cancelT = null;
+
+  function renderRestock() {
+    if (!S.view) return;
+    $('rsDay').value = String(S.view.config.restockDay || 1);
+    const c = cycle(); const ord = activeOrder();
+    const when = c.days === 0 ? 'today' : c.days > 0 ? 'in ' + c.days + (c.days === 1 ? ' day' : ' days') : Math.abs(c.days) + (c.days === -1 ? ' day' : ' days') + ' overdue';
+    $('rsWhen').textContent = ymLabel(c.month) + ' restock: ' + dateFmt.format(c.date) + ' (' + when + ')';
+    const st = $('rsStatus'); st.replaceChildren();
+    const tag = (cls, text) => { const t = document.createElement('span'); t.className = 'tag ' + cls; t.textContent = text; return t; };
+    let lines, editable = false;
+    if (ord) {
+      lines = ord.lines || {};
+      const units = Object.values(lines).reduce((a, l) => a + (l.qty || 0), 0), n = Object.values(lines).filter((l) => l.qty > 0).length;
+      if (ord.status === 'draft') { st.append(tag('t-draft', 'Being packed'), document.createTextNode(ymLabel(ord.month) + ' order: ' + n + ' parts, ' + units + ' units. Adjust quantities, then mark it shipped.')); editable = true; }
+      else st.append(tag('t-sent', 'Shipped'), document.createTextNode(ymLabel(ord.month) + ' order shipped ' + dateFmt.format(new Date(ord.sentAt)) + ': ' + n + ' parts, ' + units + ' units. Mark it received when it’s on the truck.'));
+    } else {
+      lines = proposedLines();
+      const n = Object.keys(lines).length, units = Object.values(lines).reduce((a, l) => a + l.qty, 0);
+      const last = ordersFor(S.truck).filter((o) => o.status === 'received').sort((a, b) => b.month.localeCompare(a.month))[0];
+      if (last) st.append(tag('t-received', 'Last order received'), document.createTextNode(ymLabel(last.month) + ', ' + dateFmt.format(new Date(last.receivedAt)) + '. '));
+      st.append(document.createTextNode(n ? 'If the order were packed today: ' + n + ' parts, ' + units + ' units.' : 'Nothing is below Min right now.'));
+    }
+    $('rsCreate').hidden = !!ord || !Object.keys(lines).length;
+    $('rsCreate').textContent = 'Start the ' + ymLabel(c.month) + ' order';
+    $('rsRebuild').hidden = !(ord && ord.status === 'draft');
+    $('rsSend').hidden = !(ord && ord.status === 'draft');
+    $('rsReceive').hidden = !(ord && ord.status === 'sent');
+    $('rsDownload').hidden = !Object.keys(lines).length;
+    $('rsCancel').hidden = !ord;
+    $('rsCancel').textContent = cancelArmed ? 'Click again to cancel the order' : 'Cancel this order';
+    $('rsCancel').classList.toggle('armed', cancelArmed);
+
+    const all = S.view.trucks[S.truck].parts; const tb = $('rsRows'); tb.replaceChildren();
+    const keys = Object.keys(lines).sort();
+    if (!keys.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 6; td.className = 'empty'; td.textContent = 'No parts on this order.'; tr.append(td); tb.append(tr); }
+    for (const pn of keys) {
+      const l = lines[pn], p = all[pn] || {}; const tr = document.createElement('tr');
+      const td = (cls, text) => { const c2 = document.createElement('td'); if (cls) c2.className = cls; if (text !== undefined) c2.textContent = text; tr.append(c2); return c2; };
+      td('pn', pn); td('desc hide-sm', l.d || p.d || ''); td('num', String(p.oh || 0)); td('num', String(p.mn || 0)); td('num', String(p.mx || 0));
+      const q = td('num');
+      if (editable) {
+        const i = document.createElement('input'); i.type = 'number'; i.min = '0'; i.step = '1'; i.className = 'mm'; i.value = l.qty;
+        i.setAttribute('aria-label', 'Quantity to send for ' + pn);
+        i.addEventListener('change', () => push({ t: 'ord_qty', id: ord.id, pn, qty: Math.max(0, Math.floor(Number(i.value) || 0)) }));
+        q.append(i);
+      } else { q.className = 'num oh'; q.textContent = String(l.qty); }
+      tb.append(tr);
+    }
+    const daysLeft = Math.max(0, c.days);
+    const out = parts(S.truck).filter((p) => p.st.key === 'out');
+    const risk = parts(S.truck).filter((p) => p.mx > 0 && (p.oh || 0) > 0 && (p.u || 0) > 0 && (p.oh - p.u * (daysLeft + 5) / 30.4) < 1);
+    const bits = [];
+    const names = (a) => a.slice(0, 6).map((p) => p.pn).join(', ') + (a.length > 6 ? '…' : '');
+    if (out.length) bits.push(out.length + (out.length === 1 ? ' stocked part is' : ' stocked parts are') + ' at zero on this truck (' + names(out) + ').');
+    if (risk.length) bits.push(risk.length + (risk.length === 1 ? ' part is' : ' parts are') + ' likely to run out before the restock arrives (' + names(risk) + ').');
+    $('rsRisk').textContent = bits.length ? bits.join(' ') + ' Ship early only if a call needs them; otherwise they go on the monthly order.' : '';
+    $('rsRisk').hidden = !bits.length;
+  }
+
+  // ---------- Catalog ----------
+  let CATALOG = null, catLoading = null;
+  function loadCatalog() {
+    if (CATALOG || catLoading) return catLoading;
+    catLoading = fetch('catalog.json', { cache: 'force-cache' }).then((r) => r.ok ? r.json() : {}).catch(() => ({})).then((c) => { CATALOG = c; suggest(); updatePartInfo(); });
+    return catLoading;
+  }
+  const catDesc = (pn) => CATALOG && CATALOG[pn] ? CATALOG[pn][0] : '';
+  const aMsg = (t, k) => { $('aMsg').textContent = t; $('aMsg').className = 'msg ' + (k || ''); };
+  function refNote(pn) {
+    const c = CATALOG && CATALOG[pn]; if (!c) return;
+    const bits = [];
+    if (c[1] === 'O') bits.push(pn + ' is obsolete on the price list.'); else if (c[1] === 'D') bits.push(pn + ' is discontinued on the price list.');
+    if (c[2]) bits.push('The price list says it’s sold as ' + c[2] + (CATALOG[c[2]] ? ' (' + CATALOG[c[2]][0] + ')' : '') + '. You may want to add that number instead.');
+    if (bits.length) aMsg(bits.join(' '), 'err');
+  }
+  function suggest() {
+    const raw = $('aPart').value.trim(); const q = raw.toUpperCase(); const ul = $('aSugg'); ul.replaceChildren();
+    if (!CATALOG) { if (q.length >= 2) loadCatalog(); ul.hidden = true; return; }
+    const exact = CATALOG[raw];
+    if (exact && !$('aDesc').dataset.touched) $('aDesc').value = exact[0];
+    if (q.length < 2) { ul.hidden = true; return; }
+    const words = q.split(/\s+/).filter(Boolean); const out = [];
+    for (const [pn, [d, st, ref]] of Object.entries(CATALOG)) {
+      const hay = (pn + ' ' + d).toUpperCase();
+      if (pn.toUpperCase().startsWith(q) || words.every((w) => hay.includes(w))) { out.push([pn, d, st, ref]); if (out.length >= 30) break; }
+    }
+    out.sort((a, b) => (b[0].toUpperCase().startsWith(q) - a[0].toUpperCase().startsWith(q)) || ((a[2] !== 'A') - (b[2] !== 'A')) || a[0].localeCompare(b[0]));
+    for (const [pn, d, st, ref] of out.slice(0, 12)) {
+      const li = document.createElement('li'); const b = document.createElement('button'); b.type = 'button';
+      const strong = document.createElement('b'); strong.textContent = pn;
+      b.append(strong, document.createTextNode('  ' + d + (st === 'O' ? ' (obsolete)' : st === 'D' ? ' (discontinued)' : '') + (ref ? ', sold as ' + ref : '') + (part(S.truck, pn) ? ', already on this truck' : '')));
+      b.addEventListener('click', () => { $('aPart').value = pn; $('aDesc').value = d; delete $('aDesc').dataset.touched; ul.hidden = true; aMsg(''); refNote(pn); $('aMin').focus(); });
+      li.append(b); ul.append(li);
+    }
+    ul.hidden = !out.length;
+  }
+
+  // ---------- Events ----------
+  function selectTruck(t) { S.truck = t; history.replaceState(null, '', '#' + t); cancelArmed = false; render(); }
+  document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => selectTruck(b.dataset.truck)));
+  document.querySelectorAll('.filter').forEach((b) => b.addEventListener('click', () => { S.filter = b.dataset.filter; document.querySelectorAll('.filter').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); render(); }));
+  document.querySelectorAll('.kind').forEach((b) => b.addEventListener('click', () => {
+    S.kind = b.dataset.kind; document.querySelectorAll('.kind').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    $('qtyLabel').textContent = S.kind === 'count' ? 'Counted on truck' : 'Quantity';
+  }));
+  $('search').addEventListener('input', (e) => { S.q = e.target.value; render(); });
+  $('fPart').addEventListener('input', () => { loadCatalog(); updatePartInfo(); });
+  const setMsg = (t, k) => { $('msg').textContent = t; $('msg').className = 'msg ' + (k || ''); };
+  $('save').addEventListener('click', () => {
+    if (!S.view) return;
+    const pn = $('fPart').value.trim(); const qty = Math.floor(Number($('fQty').value));
+    if (!pn) { setMsg('Enter a part number.', 'err'); $('fPart').focus(); return; }
+    if (!Number.isFinite(qty) || qty < 0 || (S.kind !== 'count' && qty === 0)) { setMsg(S.kind === 'count' ? 'Enter the number counted (0 or more).' : 'Enter a quantity of 1 or more.', 'err'); $('fQty').focus(); return; }
+    const p = part(S.truck, pn); const before = p ? p.oh || 0 : 0;
+    if ((S.kind === 'used' || S.kind === 'returned') && qty > before) { setMsg('That would take ' + pn + ' below zero. The truck shows ' + before + '. Log a count first if that’s wrong.', 'err'); return; }
+    push({ t: 'chg', truck: S.truck, pn, kind: S.kind, qty, ref: $('fRef').value.trim(), note: $('fNote').value.trim(), d: p ? undefined : catDesc(pn) });
+    const after = part(S.truck, pn).oh;
+    setMsg(KIND_TEXT[S.kind] + ' ' + (S.kind === 'count' ? '' : qty + ' x ') + pn + '. On hand is now ' + after + '.', 'okm');
+    $('fPart').value = ''; $('fQty').value = '1'; $('fNote').value = ''; $('fRef').value = ''; updatePartInfo(); $('fPart').focus();
+  });
+  $('aPart').addEventListener('input', () => { aMsg(''); loadCatalog(); suggest(); });
+  $('aPart').addEventListener('keydown', (e) => { if (e.key === 'Escape') $('aSugg').hidden = true; });
+  $('aDesc').addEventListener('input', () => { $('aDesc').dataset.touched = '1'; });
+  $('aSave').addEventListener('click', () => {
+    if (!S.view) return;
+    const pn = $('aPart').value.trim();
+    const mn = Math.floor(Number($('aMin').value)), mx = Math.floor(Number($('aMax').value)), oh = Math.floor(Number($('aOh').value));
+    if (!pn) { aMsg('Enter a part number.', 'err'); $('aPart').focus(); return; }
+    if (/\s/.test(pn) && !(CATALOG && CATALOG[pn])) { aMsg('Pick a part from the list, or type an exact part number.', 'err'); return; }
+    if (![mn, mx, oh].every((v) => Number.isFinite(v) && v >= 0)) { aMsg('Min, Max and on hand must be 0 or more.', 'err'); return; }
+    if (mx < mn) { aMsg('Max can’t be lower than Min.', 'err'); $('aMax').focus(); return; }
+    if (part(S.truck, pn)) { aMsg(pn + ' is already on ' + S.truck + '. Change its Min or Max in the parts table.', 'err'); return; }
+    push({ t: 'add', truck: S.truck, pn, d: $('aDesc').value.trim() || catDesc(pn), mn, mx, oh });
+    aMsg(pn + ' added to ' + S.truck + (CATALOG && !CATALOG[pn] ? '. It isn’t on the price list, so double-check the number.' : '.'), 'okm');
+    $('aPart').value = ''; $('aDesc').value = ''; delete $('aDesc').dataset.touched; $('aSugg').hidden = true;
+  });
+
+  for (let d = 1; d <= 28; d++) $('rsDay').append(new Option(String(d), String(d)));
+  $('rsDay').addEventListener('change', () => push({ t: 'day', v: Number($('rsDay').value) }));
+  $('rsCreate').addEventListener('click', () => { const c = cycle(); push({ t: 'ord_new', id: S.truck + '-' + c.month, truck: S.truck, month: c.month, lines: proposedLines() }); });
+  $('rsRebuild').addEventListener('click', () => { const o = activeOrder(); if (o) push({ t: 'ord_lines', id: o.id, lines: proposedLines() }); });
+  $('rsSend').addEventListener('click', () => { const o = activeOrder(); if (o) push({ t: 'ord_sent', id: o.id }); });
+  $('rsReceive').addEventListener('click', () => { const o = activeOrder(); if (o) push({ t: 'ord_recv', id: o.id }); });
+  $('rsCancel').addEventListener('click', () => {
+    const o = activeOrder(); if (!o) return;
+    if (!cancelArmed) { cancelArmed = true; clearTimeout(cancelT); cancelT = setTimeout(() => { cancelArmed = false; renderRestock(); }, 5000); renderRestock(); return; }
+    clearTimeout(cancelT); cancelArmed = false; push({ t: 'ord_cancel', id: o.id });
+  });
+  const csvDownload = (name, lines) => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv' }));
+    a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  $('rsDownload').addEventListener('click', () => {
+    const o = activeOrder(); const lines = o ? o.lines : proposedLines(); const all = S.view.trucks[S.truck].parts;
+    const esc = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+    const month = o ? o.month : cycle().month;
+    csvDownload('Packing_list_' + S.truck + '_' + month + '.csv', ['Truck,Month,Part,Description,On hand,Min,Max,Qty to send,Packed'].concat(Object.keys(lines).sort().filter((pn) => lines[pn].qty > 0).map((pn) => [S.truck, ymLabel(month), pn, lines[pn].d || (all[pn] || {}).d, (all[pn] || {}).oh || 0, (all[pn] || {}).mn || 0, (all[pn] || {}).mx || 0, lines[pn].qty, ''].map(esc).join(','))));
+  });
+
+  $('saveGit').addEventListener('click', saveToGitHub);
+  $('reload').addEventListener('click', () => load());
+  $('discard').addEventListener('click', () => {
+    if (!confirmDiscard()) return;
+    S.pending = []; store.set('pending', S.pending); rebuild();
+  });
+  let discardArmed = false, discardT = null;
+  function confirmDiscard() {
+    if (discardArmed) { discardArmed = false; clearTimeout(discardT); $('discard').textContent = 'Discard changes'; return true; }
+    discardArmed = true; $('discard').textContent = 'Click again to discard';
+    discardT = setTimeout(() => { discardArmed = false; $('discard').textContent = 'Discard changes'; }, 5000);
+    return false;
+  }
+  $('downloadData').addEventListener('click', () => {
+    if (!S.view) return;
+    const d = clone(S.view); d.updated = now();
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1) + '\n'], { type: 'application/json' }));
+    a.download = 'data.json'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+
+  // Settings dialog
+  const dlg = $('settings');
+  function openSettings(note) {
+    $('sName').value = cfg.name; $('sOwner').value = cfg.owner; $('sRepo').value = cfg.repo; $('sBranch').value = cfg.branch; $('sPath').value = cfg.path; $('sToken').value = cfg.token;
+    $('sMsg').textContent = note || ''; $('sMsg').className = 'msg ' + (note ? 'err' : '');
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  const closeSettings = () => { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); };
+  function readForm() { return { name: $('sName').value.trim(), owner: $('sOwner').value.trim(), repo: $('sRepo').value.trim(), branch: $('sBranch').value.trim() || 'main', path: $('sPath').value.trim() || 'data.json', token: $('sToken').value.trim() }; }
+  $('openSettings').addEventListener('click', () => openSettings());
+  $('sClose').addEventListener('click', closeSettings);
+  $('sSave').addEventListener('click', () => { Object.assign(cfg, readForm()); store.set('cfg', cfg); closeSettings(); load(); });
+  $('sForget').addEventListener('click', () => { $('sToken').value = ''; cfg.token = ''; store.set('cfg', cfg); $('sMsg').textContent = 'Token removed from this browser.'; $('sMsg').className = 'msg okm'; renderSync(); });
+  $('sTest').addEventListener('click', async () => {
+    const f = readForm(); const m = $('sMsg'); m.className = 'msg'; m.textContent = 'Checking…';
+    try {
+      const r = await fetch('https://api.github.com/repos/' + encodeURIComponent(f.owner) + '/' + encodeURIComponent(f.repo), { headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + f.token } });
+      if (!r.ok) throw new Error(r.status === 401 ? 'The token was refused.' : r.status === 404 ? 'Repository not found, or the token can’t see it.' : 'GitHub answered ' + r.status + '.');
+      const j = await r.json();
+      if (!j.permissions || !j.permissions.push) throw new Error('Connected, but this token can’t write to ' + f.owner + '/' + f.repo + '.');
+      m.textContent = 'Connected to ' + j.full_name + ' with write access.'; m.className = 'msg okm';
+    } catch (e) { m.textContent = e.message; m.className = 'msg err'; }
+  });
+
+  window.addEventListener('beforeunload', (e) => { if (S.pending.length) { e.preventDefault(); e.returnValue = ''; } });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !S.pending.length && !S.busy) load(true); });
+
+  render();
+  load();
+})();
+</script>
+</body>
+</html>

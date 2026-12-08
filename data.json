@@ -1,0 +1,5148 @@
+{
+ "updated": "2026-12-08T19:45:00Z",
+ "config": {
+  "restockDay": 1
+ },
+ "trucks": {
+  "Chicago": {
+   "parts": {
+    "0010584": {
+     "d": "INLET HOSE ASSY-STD.",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 127
+    },
+    "0011374": {
+     "d": "SPRING TENSIONER ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 39.3
+    },
+    "0400437": {
+     "d": "STRAIN RELIEF, RT ANGLE .360-.43 CABLE DIA.",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 9.9
+    },
+    "0400542": {
+     "d": "INSULATION, PLATEN",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 31.7
+    },
+    "060P125": {
+     "d": "SPRING (PKG/10)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 58.9
+    },
+    "0700452": {
+     "d": "POWER CORD 14/3 6-20P",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 29.5
+    },
+    "0700731": {
+     "d": "WATER PUMP DIODE ASSY.",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 34.9
+    },
+    "0700895": {
+     "d": "WIRE LIST CONTROL BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 323
+    },
+    "0700910": {
+     "d": "WIRESET, SS-400 DOM",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 201
+    },
+    "0700914": {
+     "d": "WIRE SET, HCT HORZ CONTACT TOASTER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 148.79
+    },
+    "0700915": {
+     "d": "WIRE SET, HORZ IR TSTR",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 446.93
+    },
+    "0700926": {
+     "d": "WIRE SET CONTROL BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 254
+    },
+    "0700936": {
+     "d": "POWER CORD, RT ANGLE 14/3, NEMA 5-15P PLUG",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 38.2
+    },
+    "0700973": {
+     "d": "WIRE SET, 20 CONDUCTOR ESDZ CONTROL",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 25.1
+    },
+    "0701085": {
+     "d": "WIRE HARNESS, 5TH GEN VCT (BK) MAIN",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 472
+    },
+    "0800121": {
+     "d": "LINK, CONV. BELT 3/4 P",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 6.6
+    },
+    "0800204": {
+     "d": "LINK, CONV. BELT 1/2 P",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 6.6
+    },
+    "0800280": {
+     "d": "HINGE ROD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 13.1
+    },
+    "0800455": {
+     "d": "ROD, KNOB (HEEL)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 40.4
+    },
+    "0800457": {
+     "d": "ROD, KNOB (CROWN)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 27.3
+    },
+    "1001571": {
+     "d": "LABEL, MUFFIN/BAGEL",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 14.72
+    },
+    "1001572": {
+     "d": "LABEL, MUFFFIN & BAGEL",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 14.18
+    },
+    "1002726": {
+     "d": "LABEL, CONTROL RS",
+     "mn": 4,
+     "mx": 5,
+     "oh": 3,
+     "u": 1.083,
+     "lp": 89
+    },
+    "2080105": {
+     "d": "ELBOW,QIK DISC(SOV)-1/4",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 0
+    },
+    "2080148": {
+     "d": "QUICK DISCONNECT 1/4 JG",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 57.8
+    },
+    "2100379": {
+     "d": "RAIL, SLIDE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 0
+    },
+    "210K195": {
+     "d": "BEARING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 45.8
+    },
+    "2150112": {
+     "d": "SPROCKET, 25B28 5/16BORE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 45.8
+    },
+    "2150181": {
+     "d": "SPROCKET, 25B20 1/2BORE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 0
+    },
+    "2150193": {
+     "d": "SPROCKET, 25B24 1/2BORE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 0
+    },
+    "2150199": {
+     "d": "SPROCKET 25B18 5/16BORE SALES REF: 7001652",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "pb": true,
+     "lp": 0
+    },
+    "2150251": {
+     "d": "SPROCKET 25B14 3/8 BORE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 14.2
+    },
+    "2150277": {
+     "d": "SPROCKET, DRIVE 17 TOOTH",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 49.1
+    },
+    "2150295": {
+     "d": "SPROCKET, 25B28 .395 BORE",
+     "mn": 1,
+     "mx": 1,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 53.5
+    },
+    "2190168": {
+     "d": "FITTING, BARB 1/8 NPT X 5/16 HOSE ID",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 46.9
+    },
+    "400K123": {
+     "d": "BLOWER KIT-120V",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 329
+    },
+    "4030355": {
+     "d": "THERMOSTAT, 122F-600F ADJUSTABLE",
+     "mn": 1,
+     "mx": 1,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 205
+    },
+    "4050135": {
+     "d": "THERMOCOUPLE TYPE J A/C #9020000014",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 66.5
+    },
+    "4051008": {
+     "d": "THERMOCOUPLE, TYPE K (OPEN END) MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 28.77
+    },
+    "4060355": {
+     "d": "TERMINAL BLOCK, 3-POLE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 0
+    },
+    "4070205": {
+     "d": "ASY-PCB, SS-400 SURFACE STEAMER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 498
+    },
+    "4070489": {
+     "d": "ASY-PCB, RADIANT TOASTER DISPLAY (CFA)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 0
+    },
+    "7000135": {
+     "d": "HI-LIMIT THERMOSTAT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7000136": {
+     "d": "TERMINAL BLOCK KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 24
+    },
+    "7000138": {
+     "d": "QUICK DISC.BODY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 67.6
+    },
+    "7000139": {
+     "d": "QUICK DISCONNECT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 43
+    },
+    "7000170": {
+     "d": "WATER PUMP VALVE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 118
+    },
+    "7000207": {
+     "d": "SPROCKET KIT-25B28 X 1/2",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 37.1
+    },
+    "7000240": {
+     "d": "GEARMOTOR KIT 9 RPM 50/60HZ - DUAL COIL",
+     "mn": 1,
+     "mx": 1,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 198
+    },
+    "7000249": {
+     "d": "SHEET, PLATEN (PK OF 3)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 64
+    },
+    "7000263": {
+     "d": "GEARMOTOR KIT 230V 3RPM",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 237
+    },
+    "7000272": {
+     "d": "HI-LIMIT THERMOSTAT KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.25,
+     "lp": 201
+    },
+    "7000283": {
+     "d": "T/COUPLE REPLACEMENT KIT 4050209",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 50.2
+    },
+    "7000319": {
+     "d": "TRANSFORMER REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 101.4
+    },
+    "7000348": {
+     "d": "THERMOCOUPLE REPLACEMENT KIT - MT-12",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 43.31
+    },
+    "7000369": {
+     "d": "THERMISTOR REPLACEMNT KT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 117
+    },
+    "7000370": {
+     "d": "SOLID STATE RELAY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 112
+    },
+    "7000412": {
+     "d": "CARTRIDGE REPLACEMENT KIT L-440",
+     "mn": 1,
+     "mx": 1,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 1217
+    },
+    "7000416": {
+     "d": "BLACK WAVY SILICONE BELT (PACKAGE OF 2)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 189
+    },
+    "7000446": {
+     "d": "TEFLON TUBE REPLACEMENT KIT 3 5/8 LG",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 66.5
+    },
+    "7000463": {
+     "d": "REPLACEMENT POWER CORD KIT #0700482",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.25,
+     "lp": 374
+    },
+    "7000500": {
+     "d": "MOTOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 651
+    },
+    "7000508": {
+     "d": "HORIZONTAL CONVEYOR KIT MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 126.95
+    },
+    "7000539": {
+     "d": "UNIVERSAL VCT BEARING",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 227
+    },
+    "7000652": {
+     "d": "S/S RELAY REPLACEMENT KIT #4050231",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 101.4
+    },
+    "7000669": {
+     "d": "CARBON ELEMENT KIT SINGLE / C-420",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.25,
+     "lp": 140
+    },
+    "7000694": {
+     "d": "MIRACLE STEAMER WATER FITTIG KIT - MS 200",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 145
+    },
+    "7000739": {
+     "d": "VCT CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 386
+    },
+    "7000777": {
+     "d": "BALL BEARING (2 PK)",
+     "mn": 3,
+     "mx": 4,
+     "oh": 5,
+     "u": 0.583,
+     "lp": 49.1
+    },
+    "7000799": {
+     "d": "BELT KIT HEBT/HCT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.417,
+     "lp": 491
+    },
+    "7000810": {
+     "d": "THERMOCOUPLE KIT MAIN PLATEN",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 60
+    },
+    "7000833": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 297
+    },
+    "7000846": {
+     "d": "WATER FITTING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 130
+    },
+    "7000850": {
+     "d": "WATER PUMP KIT",
+     "mn": 1,
+     "mx": 1,
+     "oh": 5,
+     "u": 0.167,
+     "lp": 455
+    },
+    "7000871": {
+     "d": "VARISTOR BOARD KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 78.5
+    },
+    "7000883": {
+     "d": "DRIVE MOTOR SPRKT KIT BK 15 SEC",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 118
+    },
+    "7000988": {
+     "d": "T'COUPLE REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 97.1
+    },
+    "7000989": {
+     "d": "SHEET, PLATEN (PK OF 2)",
+     "mn": 11,
+     "mx": 14,
+     "oh": 12,
+     "u": 2.75,
+     "lp": 55
+    },
+    "7001001": {
+     "d": "MOMENTARY SWITCH REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 112
+    },
+    "7001004": {
+     "d": "BEARING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 50.2
+    },
+    "7001005": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 532
+    },
+    "7001006": {
+     "d": "BEARING REBUILD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 308
+    },
+    "7001008": {
+     "d": "25AMP RELAY BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 108
+    },
+    "7001010": {
+     "d": "CONVEYOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 268
+    },
+    "7001014": {
+     "d": "THERMOCOUPLE KIT Ref 7001090",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 180
+    },
+    "7001016": {
+     "d": "POWER CORD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 330
+    },
+    "7001017": {
+     "d": "CONTACTOR KIT",
+     "mn": 1,
+     "mx": 1,
+     "oh": 2,
+     "u": 0.167,
+     "lp": 116
+    },
+    "7001023": {
+     "d": "MOM SWITCH REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 128
+    },
+    "7001029": {
+     "d": "CURTAIN KIT-FRONT & REAR HRT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.333,
+     "lp": 47.25
+    },
+    "7001030": {
+     "d": "CURTAIN RETAINER KIT",
+     "mn": 1,
+     "mx": 1,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 50.1
+    },
+    "7001031": {
+     "d": "CTRL HSG PROBE KIT",
+     "mn": 2,
+     "mx": 3,
+     "oh": 1,
+     "u": 0.5,
+     "lp": 204.15
+    },
+    "7001032": {
+     "d": "END HSG PROBE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 3,
+     "u": 0.167,
+     "lp": 139.43
+    },
+    "7001033": {
+     "d": "BEARING KIT (4 PACK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 87.2
+    },
+    "7001040": {
+     "d": "MOTOR BOARD KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 276.08
+    },
+    "7001041": {
+     "d": "DRIVE MOTOR KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.417,
+     "lp": 707
+    },
+    "7001042": {
+     "d": "MAIN BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 542.65
+    },
+    "7001043": {
+     "d": "DISPLAY BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 417.04
+    },
+    "7001054": {
+     "d": "GST-2H/2V BELT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 331
+    },
+    "7001085": {
+     "d": "MAIN BOARD KIT FOR RT-2",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 1112
+    },
+    "7001090": {
+     "d": "T-COUPLE KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.25,
+     "lp": 119
+    },
+    "7001115": {
+     "d": "IDLER SPRCKT RPLCMNT KIT",
+     "mn": 3,
+     "mx": 4,
+     "oh": 1,
+     "u": 1,
+     "lp": 74.2
+    },
+    "7001138": {
+     "d": "CURRENT SENSE BOARD RPL KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 136
+    },
+    "7001142": {
+     "d": "S.S. RELAY REPLACEMENT KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.25,
+     "lp": 201
+    },
+    "7001143": {
+     "d": "S.S.RELAY, RANDOM PHASE REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 6,
+     "u": 0.083,
+     "lp": 128
+    },
+    "7001144": {
+     "d": "HI-LIMIT THERMOSTAT KIT 700 DEG F",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 201
+    },
+    "7001145": {
+     "d": "TRANSFORMER, 240V/12VAC KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 50.2
+    },
+    "7001146": {
+     "d": "BLOWER FAN KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 86.2
+    },
+    "7001147": {
+     "d": "CURTAIN ASSY KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.333,
+     "lp": 87.2
+    },
+    "7001148": {
+     "d": "TRANSFORMER,120VAC/12VAC KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 74.2
+    },
+    "7001149": {
+     "d": "AXIAL FAN KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 106.9
+    },
+    "7001159": {
+     "d": "CHAIN TENSIONER KIT",
+     "mn": 1,
+     "mx": 1,
+     "oh": 2,
+     "u": 0.167,
+     "lp": 106.9
+    },
+    "7001160": {
+     "d": "IDLER SPROCKET ASSY KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.25,
+     "lp": 70.9
+    },
+    "7001168": {
+     "d": "PLATEN COVER SHEET VCTM-2 (3 PACK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 71
+    },
+    "7001172": {
+     "d": "TOP DRIVE ROLLER KIT FOR HCT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 596
+    },
+    "7001173": {
+     "d": "BTM DRIVE ROLLER KIT FOR HCT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 663
+    },
+    "7001248": {
+     "d": "ESDZ-1200 Thermocouple Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 88.3
+    },
+    "7001249": {
+     "d": "ESDZ-1200 Display Board Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 416
+    },
+    "7001253": {
+     "d": "ESDZ-1200 Main Board Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 651
+    },
+    "7001260": {
+     "d": "VCTM-2 Control Bd Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 580
+    },
+    "7001261": {
+     "d": "VCTM-2 Power Bd Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 210
+    },
+    "7001292": {
+     "d": "TUBE WELDMENT, THERMOCOUPLE - HCT-5H",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 75.3
+    },
+    "7001293": {
+     "d": "THERMOCOUPLE KIT, HCT-5H & VCTM-2 25\"",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 67.6
+    },
+    "7001294": {
+     "d": "THERMOCOUPLE & CABLE TIE KIT - HCT-5H",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 73.1
+    },
+    "7001306": {
+     "d": "SPRAY TUBE ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 58.9
+    },
+    "7001307": {
+     "d": "FILTER ASSEMBLY KIT WATER TANK",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 26.2
+    },
+    "7001311": {
+     "d": "CONVEYOR BELT ASSEMBLY 38/2 KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 144
+    },
+    "7001312": {
+     "d": "SPROCKET/BEARING ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 29.5
+    },
+    "7001313": {
+     "d": "SPROCKET/RETAINER ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 48
+    },
+    "7001317": {
+     "d": "DISFUSR ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 29.5
+    },
+    "7001319": {
+     "d": "BRACKET, SWITCH SENSOR KIT",
+     "mn": 1,
+     "mx": 1,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 141
+    },
+    "7001324": {
+     "d": "KNOB, 1/4 SHAFT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 19.7
+    },
+    "7001326": {
+     "d": "SPROCKET,25B16 1/2 BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 24
+    },
+    "7001328": {
+     "d": "SPROCKET,25B12 5/16 BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 27.3
+    },
+    "7001329": {
+     "d": "SPROCKET,25B20 1/2 BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.167,
+     "lp": 24
+    },
+    "7001330": {
+     "d": "CHAIN, DRIVE,112 LINKS KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 44.7
+    },
+    "7001339": {
+     "d": "THERMOSTAT,HI-LIMIT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 84
+    },
+    "7001340": {
+     "d": "VALVE,SOLENOID 24VAC KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7001348": {
+     "d": "SOLENOID VALVE ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 464
+    },
+    "7001349": {
+     "d": "REGULATOR ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 436
+    },
+    "7001351": {
+     "d": "SPROCKET REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 19.7
+    },
+    "7001372": {
+     "d": "VCT-2 RELAY BOARD KIT W/ POWER SWITCH",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 251
+    },
+    "7001375": {
+     "d": "DRIVE MOTOR KIT 120V/9",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 201
+    },
+    "7001376": {
+     "d": "DRIVE CHAIN REPLACEMENT KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.25,
+     "lp": 60
+    },
+    "7001393": {
+     "d": "HEEL KNOB ROD KIT, 0800455",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 36
+    },
+    "7001406": {
+     "d": "ASSY, DR CHAIN TENSION KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 52.4
+    },
+    "7001409": {
+     "d": "DRIVE CHAIN KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 75.3
+    },
+    "7001417": {
+     "d": "CONTROL BOARD KIT FRONT BOARD-SS-400",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 158.41
+    },
+    "7001418": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 126.53
+    },
+    "7001436": {
+     "d": "INTERLOCK BYPASS KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 22.9
+    },
+    "7001437": {
+     "d": "BLACK WAVY SILCN WRAP W/CLIPS (2/PK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 203
+    },
+    "7001440": {
+     "d": "FAN REPLACEMENT KIT W BRACKET & GUARD",
+     "mn": 2,
+     "mx": 2,
+     "oh": 3,
+     "u": 0.333,
+     "lp": 241
+    },
+    "7001448": {
+     "d": "MAIN BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 278
+    },
+    "7001488": {
+     "d": "CHAIN (118 LINKS) KIT, DRIVE-SGL STRAND",
+     "mn": 1,
+     "mx": 1,
+     "oh": 2,
+     "u": 0.167,
+     "lp": 46.9
+    },
+    "7001511": {
+     "d": "CHAIN (106 LINKS) KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 39.3
+    },
+    "7001529": {
+     "d": "DRIVE CHAIN TENSIONER KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 40.4
+    },
+    "7001530": {
+     "d": "MOTOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 738
+    },
+    "7001531": {
+     "d": "PUSH-ON KNOB KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.25,
+     "lp": 52.4
+    },
+    "7001536": {
+     "d": "CONVEYOR SPROCKET KIT (PACK OF 8)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 155
+    },
+    "7001537": {
+     "d": "DRIVE SPROCKET KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 76.3
+    },
+    "7001538": {
+     "d": "COMPRESSION METER GEAR KIT",
+     "mn": 3,
+     "mx": 4,
+     "oh": 7,
+     "u": 0.583,
+     "lp": 18.6
+    },
+    "7001542": {
+     "d": "HRT-5H UNDERCARRIAGE WIRING UPGRADE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 179.76
+    },
+    "7001548": {
+     "d": "DRIVE CHAIN KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.333,
+     "lp": 90.5
+    },
+    "7001571": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 837
+    },
+    "7001573": {
+     "d": "HRT Nomex Insulation Kit",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 79.8
+    },
+    "7001580": {
+     "d": "POWER SWITCH REPLACEMENT KIT (SEALED DPST)",
+     "mn": 1,
+     "mx": 1,
+     "oh": 3,
+     "u": 0.167,
+     "lp": 21.8
+    },
+    "7001595": {
+     "d": "DRIVE SPROCKET KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 3,
+     "u": 0.25,
+     "lp": 18.6
+    },
+    "7001600": {
+     "d": "SLIDE RAIL KIT - 2PK",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 54.5
+    },
+    "7001601": {
+     "d": "DRIVE CHAIN TENSIONER KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 103.6
+    },
+    "7001609": {
+     "d": "TERMINAL BLOCK KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 21.8
+    },
+    "7001625": {
+     "d": "KNOB-BALL KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 33.8
+    },
+    "7001648": {
+     "d": "SPROCKET, 25B16 5/16BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 17.5
+    },
+    "7001649": {
+     "d": "SPROCKET, 25B20 5/16BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 36
+    },
+    "7001652": {
+     "d": "SPROCKET 25B18 5/16BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 18.6
+    },
+    "7001653": {
+     "d": "SPROCKET, 25B22 5/16 KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 27.3
+    },
+    "7001658": {
+     "d": "TEMP CONTROL REPLACEMENT KIT WITH COVER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 468
+    },
+    "7001660": {
+     "d": "ROLLER TENSIONER ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 90.5
+    },
+    "7001735": {
+     "d": "DAMPER, TEFLON KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 19.7
+    },
+    "7001789": {
+     "d": "REED SWITCH ACTUATOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 111
+    },
+    "7001811": {
+     "d": "SAFETY VALVE ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 268
+    },
+    "7001812": {
+     "d": "THERMOCOUPLE W/ FITTING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7001813": {
+     "d": "WATER LEVEL PROBE ( 3.5\" ) KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 128
+    },
+    "7001821": {
+     "d": "SNAP SWITCH KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 30.6
+    },
+    "7001824": {
+     "d": "WATER LEVEL CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 597
+    },
+    "7001825": {
+     "d": "POWER SUPPLY VDC KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 141
+    },
+    "7001897": {
+     "d": "KIT, DISPLAY BOARD",
+     "mn": 4,
+     "mx": 5,
+     "oh": 0,
+     "u": 1,
+     "lp": 1338
+    },
+    "7001919": {
+     "d": "KIT, 6\" THERMOCOUPLE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 56.7
+    },
+    "7001926": {
+     "d": "KIT, FLOW REGULATOR ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 263
+    },
+    "7001927": {
+     "d": "KIT, SOLENOID VALVE ASSY",
+     "mn": 1,
+     "mx": 1,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 545
+    },
+    "7001932": {
+     "d": "RAIL, SLIDE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "lp": 112
+    },
+    "7001933": {
+     "d": "KIT, CONTROL BRD & SNUBBER BRD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 567
+    },
+    "7001940": {
+     "d": "Control Board Kit for RS-1000",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 595
+    },
+    "7001954": {
+     "d": "GEARMOTOR KIT 230V 3RPM",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 229
+    },
+    "7001957": {
+     "d": "KIT, MAIN BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 664
+    },
+    "7001958": {
+     "d": "KIT, DISPLAY BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 470
+    },
+    "7001959": {
+     "d": "KIT, POWER SUPPLY BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 250
+    },
+    "7001966": {
+     "d": "KIT, CONVEYOR BELT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 250
+    },
+    "7001969": {
+     "d": "KIT, DRIVE CHAIN",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 54.5
+    },
+    "7001977": {
+     "d": "KIT, MOTOR SPROCKET",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 52.4
+    },
+    "7001978": {
+     "d": "KIT, DRIVE SPROCKET",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.25,
+     "lp": 29.5
+    },
+    "7002014": {
+     "d": "VZN/UFL-5 DRAIN END CAP REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 159
+    },
+    "7002025": {
+     "d": "VZN-5 8 GPM END CAP INLET REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 74.2
+    },
+    "7002034": {
+     "d": "KIT, DRIVE CHAIN TENSIONER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 74.2
+    },
+    "7002037": {
+     "d": "BLACK WAVY SILCN HOOK BELT (2PK)",
+     "mn": 8,
+     "mx": 11,
+     "oh": 7,
+     "u": 2.583,
+     "lp": 165
+    },
+    "7002055": {
+     "d": "KIT,SPRING COMPRESSION SETTING",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 18.6
+    },
+    "7002098": {
+     "d": "KIT, CONTROL PANEL",
+     "mn": 1,
+     "mx": 1,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 976
+    },
+    "7002105": {
+     "d": "WATER SAMPLE KIT, 16 OZ",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 0
+    },
+    "7002155": {
+     "d": "LFT DRIVE CHAIN KIT (90 LINKS) (2150369)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 25.1
+    },
+    "7002187": {
+     "d": "GST-2H CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 402
+    },
+    "7002310": {
+     "d": "CTRL BRD KIT FOR NOODLES RS-1000",
+     "mn": 2,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.25,
+     "lp": 564
+    },
+    "7002319": {
+     "d": "WATER REGULATOR KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.333,
+     "lp": 361
+    },
+    "7002331": {
+     "d": "TW-100 PWR BOARD RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 251
+    },
+    "7002332": {
+     "d": "TW-100 VAR BOARD RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7002333": {
+     "d": "KIT, THERMOSTAT 1/2 Disc Auto Reset",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 32.7
+    },
+    "7002334": {
+     "d": "TW-100 T-COUPLE RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 106.9
+    },
+    "7002335": {
+     "d": "TW-100 P BUTTON RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 73.1
+    },
+    "7002365": {
+     "d": "PLAT CVR SHT VCTM-2 3-PK",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 77
+    },
+    "7002389": {
+     "d": "KIT, DRIVE MOTOR ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 491
+    },
+    "7002430": {
+     "d": "Conveyor Cover Rod Kit",
+     "mn": 1,
+     "mx": 1,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 45.8
+    },
+    "7002435": {
+     "d": "PROP ROD ASSEMBLY KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 159
+    },
+    "7002456": {
+     "d": "DRIVE MOTOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 614
+    },
+    "7002477": {
+     "d": "KIT, ASY-PCB, VCTM MINI",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 791
+    },
+    "7002557": {
+     "d": "SILICONE TUBE W/CHECK VALVE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 76.3
+    },
+    "7002576": {
+     "d": "KIT,IS-1000 Drain Valve",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 587
+    },
+    "7002577": {
+     "d": "IS-1000 Clean/Fill Valve",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 238
+    },
+    "7002582": {
+     "d": "IS-1000 STEAM VALVE, KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 331
+    },
+    "7002603": {
+     "d": "PRESSURE SWITCH & GAUGE IS-1000 GEN2 & 2.5",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 476
+    },
+    "7002646": {
+     "d": "KIT, CONTROL BOARD, GST-2H",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 753
+    },
+    "7002692": {
+     "d": "KIT, TERMINAL BLOCK",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 87.2
+    },
+    "7002693": {
+     "d": "KIT, INDICATOR LIGHT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 96
+    },
+    "7002695": {
+     "d": "KIT, POWER CORD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 102.5
+    },
+    "7002698": {
+     "d": "BLACK WAVY SILCN BELT W/CLIPS (2/PK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 165
+    },
+    "7002753": {
+     "d": "SPROCKET KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 84
+    },
+    "7002765": {
+     "d": "SHEET, PLATEN (PK OF 3)",
+     "mn": 5,
+     "mx": 6,
+     "oh": 7,
+     "u": 0.833,
+     "lp": 59
+    },
+    "7002767": {
+     "d": "KIT, CONVEYOR BELT ASSEMBLY 37/2",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 220
+    },
+    "7002785": {
+     "d": "BLACK WAVY SILCN HOOK BELT (1PK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 165
+    },
+    "7002837": {
+     "d": "KIT, 0015181 MOTOR",
+     "mn": 1,
+     "mx": 1,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 187
+    },
+    "7002853": {
+     "d": "SHEET, PLATEN CVR (PK OF 3)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 64
+    },
+    "7002899": {
+     "d": "KIT, PWR SUPPLY MODULE w/ SET VOLTAGE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 174
+    },
+    "7002977": {
+     "d": "KIT, IDLER SPROCKET ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 145
+    },
+    "7010021": {
+     "d": "KIT, WRO-50-R 5 MICRON SEDIMENT FILTER",
+     "mn": 1,
+     "mx": 1,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 40
+    },
+    "7010022": {
+     "d": "KIT, WRO-50-R CARBON BLOCK",
+     "mn": 1,
+     "mx": 1,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 60
+    },
+    "7010023": {
+     "d": "KIT, WRO-50-R MEMBRANE, 50 GPD",
+     "mn": 1,
+     "mx": 1,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 85
+    },
+    "7010090": {
+     "d": "CONTROL BOARD DnB 9211044",
+     "mn": 3,
+     "mx": 3,
+     "oh": 0,
+     "u": 0.333,
+     "lp": 542
+    }
+   }
+  },
+  "Philadelphia": {
+   "parts": {
+    "0010584": {
+     "d": "INLET HOSE ASSY-STD.",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 127
+    },
+    "0011374": {
+     "d": "SPRING TENSIONER ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 39.3
+    },
+    "0400542": {
+     "d": "INSULATION, PLATEN",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 31.7
+    },
+    "060P125": {
+     "d": "SPRING (PKG/10)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 58.9
+    },
+    "0700452": {
+     "d": "POWER CORD 14/3 6-20P",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 29.5
+    },
+    "0700731": {
+     "d": "WATER PUMP DIODE ASSY.",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 34.9
+    },
+    "0700914": {
+     "d": "WIRE SET, HCT HORZ CONTACT TOASTER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 148.79
+    },
+    "0700915": {
+     "d": "WIRE SET, HORZ IR TSTR",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 446.93
+    },
+    "0700926": {
+     "d": "WIRE SET CONTROL BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 254
+    },
+    "0700973": {
+     "d": "WIRE SET, 20 CONDUCTOR ESDZ CONTROL",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 25.1
+    },
+    "0800121": {
+     "d": "LINK, CONV. BELT 3/4 P",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 6.6
+    },
+    "0800204": {
+     "d": "LINK, CONV. BELT 1/2 P",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 6.6
+    },
+    "0800280": {
+     "d": "HINGE ROD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 13.1
+    },
+    "0800455": {
+     "d": "ROD, KNOB (HEEL)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 40.4
+    },
+    "0800457": {
+     "d": "ROD, KNOB (CROWN)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 27.3
+    },
+    "1002726": {
+     "d": "LABEL, CONTROL RS",
+     "mn": 0,
+     "mx": 0,
+     "oh": 5,
+     "u": 0.083,
+     "lp": 89
+    },
+    "2080118": {
+     "d": "QUICK DISCONNECT-FEMALE 1/4NPT - BRASS",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 53.5
+    },
+    "2080148": {
+     "d": "QUICK DISCONNECT 1/4 JG",
+     "mn": 0,
+     "mx": 0,
+     "oh": 3,
+     "pb": true,
+     "lp": 57.8
+    },
+    "210K195": {
+     "d": "BEARING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 45.8
+    },
+    "211P127": {
+     "d": "EXT. RETAINER RING",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 14.2
+    },
+    "2150251": {
+     "d": "SPROCKET 25B14 3/8 BORE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 14.2
+    },
+    "2150277": {
+     "d": "SPROCKET, DRIVE 17 TOOTH",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 49.1
+    },
+    "400K123": {
+     "d": "BLOWER KIT-120V",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 329
+    },
+    "4030355": {
+     "d": "THERMOSTAT, 122F-600F ADJUSTABLE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 205
+    },
+    "403K116": {
+     "d": "THERMOSTAT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 127
+    },
+    "4050135": {
+     "d": "THERMOCOUPLE TYPE J A/C #9020000014",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 66.5
+    },
+    "4051008": {
+     "d": "THERMOCOUPLE, TYPE K (OPEN END) MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 28.77
+    },
+    "4060355": {
+     "d": "TERMINAL BLOCK, 3-POLE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 0
+    },
+    "4070205": {
+     "d": "ASY-PCB, SS-400 SURFACE STEAMER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 498
+    },
+    "7000135": {
+     "d": "HI-LIMIT THERMOSTAT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7000136": {
+     "d": "TERMINAL BLOCK KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 24
+    },
+    "7000138": {
+     "d": "QUICK DISC.BODY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 67.6
+    },
+    "7000139": {
+     "d": "QUICK DISCONNECT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 43
+    },
+    "7000170": {
+     "d": "WATER PUMP VALVE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 118
+    },
+    "7000249": {
+     "d": "SHEET, PLATEN (PK OF 3)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 64
+    },
+    "7000263": {
+     "d": "GEARMOTOR KIT 230V 3RPM",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 237
+    },
+    "7000272": {
+     "d": "HI-LIMIT THERMOSTAT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 201
+    },
+    "7000283": {
+     "d": "T/COUPLE REPLACEMENT KIT 4050209",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 50.2
+    },
+    "7000319": {
+     "d": "TRANSFORMER REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 4,
+     "lp": 101.4
+    },
+    "7000348": {
+     "d": "THERMOCOUPLE REPLACEMENT KIT - MT-12",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 43.31
+    },
+    "7000370": {
+     "d": "SOLID STATE RELAY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 112
+    },
+    "7000446": {
+     "d": "TEFLON TUBE REPLACEMENT KIT 3 5/8 LG",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 66.5
+    },
+    "7000508": {
+     "d": "HORIZONTAL CONVEYOR KIT MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 126.95
+    },
+    "7000539": {
+     "d": "UNIVERSAL VCT BEARING",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 227
+    },
+    "7000652": {
+     "d": "S/S RELAY REPLACEMENT KIT #4050231",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 101.4
+    },
+    "7000694": {
+     "d": "MIRACLE STEAMER WATER FITTIG KIT - MS 200",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 145
+    },
+    "7000777": {
+     "d": "BALL BEARING (2 PK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 49.1
+    },
+    "7000799": {
+     "d": "BELT KIT HEBT/HCT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 491
+    },
+    "7000810": {
+     "d": "THERMOCOUPLE KIT MAIN PLATEN",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 60
+    },
+    "7000833": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 297
+    },
+    "7000846": {
+     "d": "WATER FITTING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 130
+    },
+    "7000850": {
+     "d": "WATER PUMP KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.25,
+     "lp": 455
+    },
+    "7000871": {
+     "d": "VARISTOR BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 78.5
+    },
+    "7000988": {
+     "d": "T'COUPLE REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 97.1
+    },
+    "7000989": {
+     "d": "SHEET, PLATEN (PK OF 2)",
+     "mn": 2,
+     "mx": 3,
+     "oh": 2,
+     "u": 0.5,
+     "lp": 55
+    },
+    "7001001": {
+     "d": "MOMENTARY SWITCH REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 112
+    },
+    "7001004": {
+     "d": "BEARING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 50.2
+    },
+    "7001005": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 532
+    },
+    "7001006": {
+     "d": "BEARING REBUILD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 308
+    },
+    "7001007": {
+     "d": "DISPLAY BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 438
+    },
+    "7001008": {
+     "d": "25AMP RELAY BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 108
+    },
+    "7001010": {
+     "d": "CONVEYOR KIT",
+     "mn": 1,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 268
+    },
+    "7001014": {
+     "d": "THERMOCOUPLE KIT Ref 7001090",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 180
+    },
+    "7001016": {
+     "d": "POWER CORD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 330
+    },
+    "7001017": {
+     "d": "CONTACTOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 116
+    },
+    "7001023": {
+     "d": "MOM SWITCH REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 128
+    },
+    "7001029": {
+     "d": "CURTAIN KIT-FRONT & REAR HRT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.25,
+     "lp": 47.25
+    },
+    "7001031": {
+     "d": "CTRL HSG PROBE KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.25,
+     "lp": 204.15
+    },
+    "7001033": {
+     "d": "BEARING KIT (4 PACK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "pb": true,
+     "lp": 87.2
+    },
+    "7001040": {
+     "d": "MOTOR BOARD KIT",
+     "mn": 1,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 276.08
+    },
+    "7001041": {
+     "d": "DRIVE MOTOR KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.25,
+     "lp": 707
+    },
+    "7001042": {
+     "d": "MAIN BOARD KIT",
+     "mn": 1,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 542.65
+    },
+    "7001043": {
+     "d": "DISPLAY BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 417.04
+    },
+    "7001054": {
+     "d": "GST-2H/2V BELT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 331
+    },
+    "7001085": {
+     "d": "MAIN BOARD KIT FOR RT-2",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 1112
+    },
+    "7001090": {
+     "d": "T-COUPLE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 119
+    },
+    "7001115": {
+     "d": "IDLER SPRCKT RPLCMNT KIT",
+     "mn": 2,
+     "mx": 3,
+     "oh": 3,
+     "u": 0.417,
+     "lp": 74.2
+    },
+    "7001135": {
+     "d": "CONVEYOR BELT RPLCMNT KIT 37/2 VCT-2",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 205
+    },
+    "7001136": {
+     "d": "CONV BELT REPLACEMENT LINKS, 1/2 & 3/4",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 37.1
+    },
+    "7001138": {
+     "d": "CURRENT SENSE BOARD RPL KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 136
+    },
+    "7001142": {
+     "d": "S.S. RELAY REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 201
+    },
+    "7001143": {
+     "d": "S.S.RELAY, RANDOM PHASE REPLACEMENT KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.25,
+     "lp": 128
+    },
+    "7001144": {
+     "d": "HI-LIMIT THERMOSTAT KIT 700 DEG F",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "lp": 201
+    },
+    "7001145": {
+     "d": "TRANSFORMER, 240V/12VAC KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 50.2
+    },
+    "7001146": {
+     "d": "BLOWER FAN KIT",
+     "mn": 1,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 86.2
+    },
+    "7001147": {
+     "d": "CURTAIN ASSY KIT",
+     "mn": 1,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 87.2
+    },
+    "7001148": {
+     "d": "TRANSFORMER,120VAC/12VAC KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 74.2
+    },
+    "7001149": {
+     "d": "AXIAL FAN KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 106.9
+    },
+    "7001160": {
+     "d": "IDLER SPROCKET ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 70.9
+    },
+    "7001168": {
+     "d": "PLATEN COVER SHEET VCTM-2 (3 PACK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 71
+    },
+    "7001172": {
+     "d": "TOP DRIVE ROLLER KIT FOR HCT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 596
+    },
+    "7001248": {
+     "d": "ESDZ-1200 Thermocouple Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "pb": true,
+     "lp": 88.3
+    },
+    "7001249": {
+     "d": "ESDZ-1200 Display Board Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 416
+    },
+    "7001253": {
+     "d": "ESDZ-1200 Main Board Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 651
+    },
+    "7001260": {
+     "d": "VCTM-2 Control Bd Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 580
+    },
+    "7001261": {
+     "d": "VCTM-2 Power Bd Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 210
+    },
+    "7001291": {
+     "d": "THERMOCOUPLE KIT HCT-5H 52\"",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 74.2
+    },
+    "7001293": {
+     "d": "THERMOCOUPLE KIT, HCT-5H & VCTM-2 25\"",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 67.6
+    },
+    "7001294": {
+     "d": "THERMOCOUPLE & CABLE TIE KIT - HCT-5H",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 73.1
+    },
+    "7001306": {
+     "d": "SPRAY TUBE ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 58.9
+    },
+    "7001307": {
+     "d": "FILTER ASSEMBLY KIT WATER TANK",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 26.2
+    },
+    "7001311": {
+     "d": "CONVEYOR BELT ASSEMBLY 38/2 KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 144
+    },
+    "7001312": {
+     "d": "SPROCKET/BEARING ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 29.5
+    },
+    "7001313": {
+     "d": "SPROCKET/RETAINER ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 48
+    },
+    "7001317": {
+     "d": "DISFUSR ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 29.5
+    },
+    "7001319": {
+     "d": "BRACKET, SWITCH SENSOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 141
+    },
+    "7001324": {
+     "d": "KNOB, 1/4 SHAFT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 19.7
+    },
+    "7001328": {
+     "d": "SPROCKET,25B12 5/16 BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 27.3
+    },
+    "7001329": {
+     "d": "SPROCKET,25B20 1/2 BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 24
+    },
+    "7001339": {
+     "d": "THERMOSTAT,HI-LIMIT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 84
+    },
+    "7001340": {
+     "d": "VALVE,SOLENOID 24VAC KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7001348": {
+     "d": "SOLENOID VALVE ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 464
+    },
+    "7001349": {
+     "d": "REGULATOR ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 436
+    },
+    "7001351": {
+     "d": "SPROCKET REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 19.7
+    },
+    "7001372": {
+     "d": "VCT-2 RELAY BOARD KIT W/ POWER SWITCH",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 251
+    },
+    "7001375": {
+     "d": "DRIVE MOTOR KIT 120V/9",
+     "mn": 2,
+     "mx": 3,
+     "oh": 1,
+     "u": 0.5,
+     "lp": 201
+    },
+    "7001376": {
+     "d": "DRIVE CHAIN REPLACEMENT KIT",
+     "mn": 2,
+     "mx": 3,
+     "oh": 1,
+     "u": 0.417,
+     "lp": 60
+    },
+    "7001406": {
+     "d": "ASSY, DR CHAIN TENSION KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 52.4
+    },
+    "7001409": {
+     "d": "DRIVE CHAIN KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 75.3
+    },
+    "7001418": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 126.53
+    },
+    "7001436": {
+     "d": "INTERLOCK BYPASS KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 22.9
+    },
+    "7001440": {
+     "d": "FAN REPLACEMENT KIT W BRACKET & GUARD",
+     "mn": 3,
+     "mx": 3,
+     "oh": 3,
+     "u": 0.583,
+     "lp": 241
+    },
+    "7001448": {
+     "d": "MAIN BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 278
+    },
+    "7001488": {
+     "d": "CHAIN (118 LINKS) KIT, DRIVE-SGL STRAND",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 46.9
+    },
+    "7001529": {
+     "d": "DRIVE CHAIN TENSIONER KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 40.4
+    },
+    "7001530": {
+     "d": "MOTOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 738
+    },
+    "7001531": {
+     "d": "PUSH-ON KNOB KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 52.4
+    },
+    "7001537": {
+     "d": "DRIVE SPROCKET KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 76.3
+    },
+    "7001538": {
+     "d": "COMPRESSION METER GEAR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 18.6
+    },
+    "7001542": {
+     "d": "HRT-5H UNDERCARRIAGE WIRING UPGRADE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 179.76
+    },
+    "7001548": {
+     "d": "DRIVE CHAIN KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 90.5
+    },
+    "7001571": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 837
+    },
+    "7001579": {
+     "d": "REPLACEMENT KIT FOR 4070208",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 66.5
+    },
+    "7001580": {
+     "d": "POWER SWITCH REPLACEMENT KIT (SEALED DPST)",
+     "mn": 2,
+     "mx": 2,
+     "oh": 3,
+     "u": 0.25,
+     "lp": 21.8
+    },
+    "7001595": {
+     "d": "DRIVE SPROCKET KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "lp": 18.6
+    },
+    "7001601": {
+     "d": "DRIVE CHAIN TENSIONER KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 103.6
+    },
+    "7001609": {
+     "d": "TERMINAL BLOCK KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 21.8
+    },
+    "7001625": {
+     "d": "KNOB-BALL KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 33.8
+    },
+    "7001648": {
+     "d": "SPROCKET, 25B16 5/16BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 17.5
+    },
+    "7001649": {
+     "d": "SPROCKET, 25B20 5/16BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 36
+    },
+    "7001652": {
+     "d": "SPROCKET 25B18 5/16BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 18.6
+    },
+    "7001653": {
+     "d": "SPROCKET, 25B22 5/16 KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 27.3
+    },
+    "7001658": {
+     "d": "TEMP CONTROL REPLACEMENT KIT WITH COVER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 468
+    },
+    "7001660": {
+     "d": "ROLLER TENSIONER ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 90.5
+    },
+    "7001735": {
+     "d": "DAMPER, TEFLON KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 19.7
+    },
+    "7001789": {
+     "d": "REED SWITCH ACTUATOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 111
+    },
+    "7001897": {
+     "d": "KIT, DISPLAY BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 1338
+    },
+    "7001919": {
+     "d": "KIT, 6\" THERMOCOUPLE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 3,
+     "pb": true,
+     "lp": 56.7
+    },
+    "7001926": {
+     "d": "KIT, FLOW REGULATOR ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 263
+    },
+    "7001927": {
+     "d": "KIT, SOLENOID VALVE ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 545
+    },
+    "7001932": {
+     "d": "RAIL, SLIDE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 112
+    },
+    "7001933": {
+     "d": "KIT, CONTROL BRD & SNUBBER BRD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 567
+    },
+    "7001954": {
+     "d": "GEARMOTOR KIT 230V 3RPM",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 229
+    },
+    "7001957": {
+     "d": "KIT, MAIN BOARD",
+     "mn": 1,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 664
+    },
+    "7001958": {
+     "d": "KIT, DISPLAY BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "pb": true,
+     "lp": 470
+    },
+    "7001959": {
+     "d": "KIT, POWER SUPPLY BOARD",
+     "mn": 1,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 250
+    },
+    "7001966": {
+     "d": "KIT, CONVEYOR BELT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 250
+    },
+    "7001969": {
+     "d": "KIT, DRIVE CHAIN",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 54.5
+    },
+    "7001977": {
+     "d": "KIT, MOTOR SPROCKET",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 52.4
+    },
+    "7002034": {
+     "d": "KIT, DRIVE CHAIN TENSIONER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "pb": true,
+     "lp": 74.2
+    },
+    "7002037": {
+     "d": "BLACK WAVY SILCN HOOK BELT (2PK)",
+     "mn": 2,
+     "mx": 2,
+     "oh": 3,
+     "u": 0.333,
+     "lp": 165
+    },
+    "7002055": {
+     "d": "KIT,SPRING COMPRESSION SETTING",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 18.6
+    },
+    "7002098": {
+     "d": "KIT, CONTROL PANEL",
+     "mn": 1,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 976
+    },
+    "7002155": {
+     "d": "LFT DRIVE CHAIN KIT (90 LINKS) (2150369)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 25.1
+    },
+    "7002187": {
+     "d": "GST-2H CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 402
+    },
+    "7002310": {
+     "d": "CTRL BRD KIT FOR NOODLES RS-1000",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 564
+    },
+    "7002319": {
+     "d": "WATER REGULATOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 361
+    },
+    "7002330": {
+     "d": "TW-100 MAIN BRD RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 428
+    },
+    "7002331": {
+     "d": "TW-100 PWR BOARD RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 251
+    },
+    "7002332": {
+     "d": "TW-100 VAR BOARD RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7002333": {
+     "d": "KIT, THERMOSTAT 1/2 Disc Auto Reset",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 32.7
+    },
+    "7002334": {
+     "d": "TW-100 T-COUPLE RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 106.9
+    },
+    "7002335": {
+     "d": "TW-100 P BUTTON RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 73.1
+    },
+    "7002389": {
+     "d": "KIT, DRIVE MOTOR ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 491
+    },
+    "7002430": {
+     "d": "Conveyor Cover Rod Kit",
+     "mn": 3,
+     "mx": 3,
+     "oh": 0,
+     "u": 0.333,
+     "lp": 45.8
+    },
+    "7002456": {
+     "d": "DRIVE MOTOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 614
+    },
+    "7002477": {
+     "d": "KIT, ASY-PCB, VCTM MINI",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 791
+    },
+    "7002557": {
+     "d": "SILICONE TUBE W/CHECK VALVE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 76.3
+    },
+    "7002646": {
+     "d": "KIT, CONTROL BOARD, GST-2H",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 753
+    },
+    "7002692": {
+     "d": "KIT, TERMINAL BLOCK",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 87.2
+    },
+    "7002695": {
+     "d": "KIT, POWER CORD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 102.5
+    },
+    "7002698": {
+     "d": "BLACK WAVY SILCN BELT W/CLIPS (2/PK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 165
+    },
+    "7002753": {
+     "d": "SPROCKET KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 84
+    },
+    "7002765": {
+     "d": "SHEET, PLATEN (PK OF 3)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 59
+    },
+    "7002767": {
+     "d": "KIT, CONVEYOR BELT ASSEMBLY 37/2",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 220
+    },
+    "7002837": {
+     "d": "KIT, 0015181 MOTOR",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 187
+    },
+    "7002853": {
+     "d": "SHEET, PLATEN CVR (PK OF 3)",
+     "mn": 2,
+     "mx": 3,
+     "oh": 1,
+     "u": 0.25,
+     "lp": 64
+    },
+    "7002899": {
+     "d": "KIT, PWR SUPPLY MODULE w/ SET VOLTAGE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "lp": 174
+    },
+    "7002977": {
+     "d": "KIT, IDLER SPROCKET ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 145
+    },
+    "7010090": {
+     "d": "CONTROL BOARD DnB 9211044",
+     "mn": 5,
+     "mx": 5,
+     "oh": 0,
+     "u": 0.583,
+     "lp": 542
+    }
+   }
+  },
+  "Orlando": {
+   "parts": {
+    "0011374": {
+     "d": "SPRING TENSIONER ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 39.3
+    },
+    "0400542": {
+     "d": "INSULATION, PLATEN",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 31.7
+    },
+    "060P125": {
+     "d": "SPRING (PKG/10)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 58.9
+    },
+    "0700452": {
+     "d": "POWER CORD 14/3 6-20P",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 29.5
+    },
+    "0700731": {
+     "d": "WATER PUMP DIODE ASSY.",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 34.9
+    },
+    "0700910": {
+     "d": "WIRESET, SS-400 DOM",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 201
+    },
+    "0700914": {
+     "d": "WIRE SET, HCT HORZ CONTACT TOASTER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 148.79
+    },
+    "0700915": {
+     "d": "WIRE SET, HORZ IR TSTR",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 446.93
+    },
+    "0700926": {
+     "d": "WIRE SET CONTROL BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 254
+    },
+    "0700973": {
+     "d": "WIRE SET, 20 CONDUCTOR ESDZ CONTROL",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 25.1
+    },
+    "0800204": {
+     "d": "LINK, CONV. BELT 1/2 P",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 6.6
+    },
+    "0800280": {
+     "d": "HINGE ROD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 13.1
+    },
+    "0800455": {
+     "d": "ROD, KNOB (HEEL)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 40.4
+    },
+    "0800457": {
+     "d": "ROD, KNOB (CROWN)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 27.3
+    },
+    "1002696": {
+     "d": "LABEL, CONTROL",
+     "mn": 0,
+     "mx": 0,
+     "oh": 4,
+     "u": 0.083,
+     "lp": 70.9
+    },
+    "1002726": {
+     "d": "LABEL, CONTROL RS",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 89
+    },
+    "2080148": {
+     "d": "QUICK DISCONNECT 1/4 JG",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 57.8
+    },
+    "210K195": {
+     "d": "BEARING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 45.8
+    },
+    "211P127": {
+     "d": "EXT. RETAINER RING",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 14.2
+    },
+    "2150251": {
+     "d": "SPROCKET 25B14 3/8 BORE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 14.2
+    },
+    "2150277": {
+     "d": "SPROCKET, DRIVE 17 TOOTH",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 49.1
+    },
+    "2190168": {
+     "d": "FITTING, BARB 1/8 NPT X 5/16 HOSE ID",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 46.9
+    },
+    "400K123": {
+     "d": "BLOWER KIT-120V",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 329
+    },
+    "4030355": {
+     "d": "THERMOSTAT, 122F-600F ADJUSTABLE",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.25,
+     "lp": 205
+    },
+    "4050135": {
+     "d": "THERMOCOUPLE TYPE J A/C #9020000014",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 66.5
+    },
+    "4051008": {
+     "d": "THERMOCOUPLE, TYPE K (OPEN END) MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 28.77
+    },
+    "4060355": {
+     "d": "TERMINAL BLOCK, 3-POLE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 3,
+     "lp": 0
+    },
+    "7000135": {
+     "d": "HI-LIMIT THERMOSTAT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7000136": {
+     "d": "TERMINAL BLOCK KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 24
+    },
+    "7000138": {
+     "d": "QUICK DISC.BODY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 67.6
+    },
+    "7000139": {
+     "d": "QUICK DISCONNECT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 43
+    },
+    "7000170": {
+     "d": "WATER PUMP VALVE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 118
+    },
+    "7000207": {
+     "d": "SPROCKET KIT-25B28 X 1/2",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 37.1
+    },
+    "7000240": {
+     "d": "GEARMOTOR KIT 9 RPM 50/60HZ - DUAL COIL",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 198
+    },
+    "7000249": {
+     "d": "SHEET, PLATEN (PK OF 3)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 64
+    },
+    "7000250": {
+     "d": "SHEET, PLATEN (PK OF 10)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 226
+    },
+    "7000263": {
+     "d": "GEARMOTOR KIT 230V 3RPM",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 237
+    },
+    "7000272": {
+     "d": "HI-LIMIT THERMOSTAT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 6,
+     "lp": 201
+    },
+    "7000283": {
+     "d": "T/COUPLE REPLACEMENT KIT 4050209",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 50.2
+    },
+    "7000319": {
+     "d": "TRANSFORMER REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 4,
+     "u": 0.083,
+     "lp": 101.4
+    },
+    "7000370": {
+     "d": "SOLID STATE RELAY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 5,
+     "lp": 112
+    },
+    "7000446": {
+     "d": "TEFLON TUBE REPLACEMENT KIT 3 5/8 LG",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 66.5
+    },
+    "7000500": {
+     "d": "MOTOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 651
+    },
+    "7000508": {
+     "d": "HORIZONTAL CONVEYOR KIT MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 126.95
+    },
+    "7000539": {
+     "d": "UNIVERSAL VCT BEARING",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 227
+    },
+    "7000652": {
+     "d": "S/S RELAY REPLACEMENT KIT #4050231",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 101.4
+    },
+    "7000694": {
+     "d": "MIRACLE STEAMER WATER FITTIG KIT - MS 200",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 145
+    },
+    "7000739": {
+     "d": "VCT CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 386
+    },
+    "7000777": {
+     "d": "BALL BEARING (2 PK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 49.1
+    },
+    "7000799": {
+     "d": "BELT KIT HEBT/HCT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 491
+    },
+    "7000810": {
+     "d": "THERMOCOUPLE KIT MAIN PLATEN",
+     "mn": 0,
+     "mx": 0,
+     "oh": 7,
+     "lp": 60
+    },
+    "7000833": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 297
+    },
+    "7000846": {
+     "d": "WATER FITTING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 130
+    },
+    "7000850": {
+     "d": "WATER PUMP KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.333,
+     "lp": 455
+    },
+    "7000871": {
+     "d": "VARISTOR BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 78.5
+    },
+    "7000883": {
+     "d": "DRIVE MOTOR SPRKT KIT BK 15 SEC",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "pb": true,
+     "lp": 118
+    },
+    "7000979": {
+     "d": "CTRL BD REPLACEMENT KIT SS-200TT SS-400TT MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 396
+    },
+    "7000988": {
+     "d": "T'COUPLE REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 3,
+     "lp": 97.1
+    },
+    "7000989": {
+     "d": "SHEET, PLATEN (PK OF 2)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 55
+    },
+    "7001001": {
+     "d": "MOMENTARY SWITCH REPLACEMENT KIT",
+     "mn": 1,
+     "mx": 2,
+     "oh": 3,
+     "u": 0.167,
+     "lp": 112
+    },
+    "7001004": {
+     "d": "BEARING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 50.2
+    },
+    "7001005": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 532
+    },
+    "7001006": {
+     "d": "BEARING REBUILD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 308
+    },
+    "7001007": {
+     "d": "DISPLAY BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 438
+    },
+    "7001008": {
+     "d": "25AMP RELAY BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 108
+    },
+    "7001010": {
+     "d": "CONVEYOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 268
+    },
+    "7001014": {
+     "d": "THERMOCOUPLE KIT Ref 7001090",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 180
+    },
+    "7001016": {
+     "d": "POWER CORD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 330
+    },
+    "7001017": {
+     "d": "CONTACTOR KIT",
+     "mn": 1,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 116
+    },
+    "7001029": {
+     "d": "CURTAIN KIT-FRONT & REAR HRT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 47.25
+    },
+    "7001031": {
+     "d": "CTRL HSG PROBE KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.25,
+     "lp": 204.15
+    },
+    "7001032": {
+     "d": "END HSG PROBE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 139.43
+    },
+    "7001033": {
+     "d": "BEARING KIT (4 PACK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 87.2
+    },
+    "7001040": {
+     "d": "MOTOR BOARD KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.25,
+     "lp": 276.08
+    },
+    "7001041": {
+     "d": "DRIVE MOTOR KIT",
+     "mn": 2,
+     "mx": 3,
+     "oh": 0,
+     "u": 0.417,
+     "lp": 707
+    },
+    "7001042": {
+     "d": "MAIN BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 542.65
+    },
+    "7001043": {
+     "d": "DISPLAY BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 417.04
+    },
+    "7001085": {
+     "d": "MAIN BOARD KIT FOR RT-2",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 1112
+    },
+    "7001090": {
+     "d": "T-COUPLE KIT",
+     "mn": 3,
+     "mx": 3,
+     "oh": 4,
+     "u": 0.5,
+     "lp": 119
+    },
+    "7001115": {
+     "d": "IDLER SPRCKT RPLCMNT KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.25,
+     "lp": 74.2
+    },
+    "7001136": {
+     "d": "CONV BELT REPLACEMENT LINKS, 1/2 & 3/4",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 37.1
+    },
+    "7001142": {
+     "d": "S.S. RELAY REPLACEMENT KIT",
+     "mn": 2,
+     "mx": 3,
+     "oh": 5,
+     "u": 0.5,
+     "lp": 201
+    },
+    "7001143": {
+     "d": "S.S.RELAY, RANDOM PHASE REPLACEMENT KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 4,
+     "u": 0.25,
+     "lp": 128
+    },
+    "7001144": {
+     "d": "HI-LIMIT THERMOSTAT KIT 700 DEG F",
+     "mn": 0,
+     "mx": 0,
+     "oh": 3,
+     "u": 0.083,
+     "lp": 201
+    },
+    "7001145": {
+     "d": "TRANSFORMER, 240V/12VAC KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 50.2
+    },
+    "7001146": {
+     "d": "BLOWER FAN KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 86.2
+    },
+    "7001147": {
+     "d": "CURTAIN ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 87.2
+    },
+    "7001148": {
+     "d": "TRANSFORMER,120VAC/12VAC KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 74.2
+    },
+    "7001149": {
+     "d": "AXIAL FAN KIT",
+     "mn": 1,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.167,
+     "lp": 106.9
+    },
+    "7001160": {
+     "d": "IDLER SPROCKET ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 70.9
+    },
+    "7001168": {
+     "d": "PLATEN COVER SHEET VCTM-2 (3 PACK)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 3,
+     "u": 0.083,
+     "lp": 71
+    },
+    "7001172": {
+     "d": "TOP DRIVE ROLLER KIT FOR HCT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 596
+    },
+    "7001248": {
+     "d": "ESDZ-1200 Thermocouple Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 88.3
+    },
+    "7001249": {
+     "d": "ESDZ-1200 Display Board Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 416
+    },
+    "7001253": {
+     "d": "ESDZ-1200 Main Board Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 651
+    },
+    "7001260": {
+     "d": "VCTM-2 Control Bd Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 580
+    },
+    "7001261": {
+     "d": "VCTM-2 Power Bd Kit MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 210
+    },
+    "7001274": {
+     "d": "VCTM-2 Power Cord Kit 0700976 MCD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 135
+    },
+    "7001291": {
+     "d": "THERMOCOUPLE KIT HCT-5H 52\"",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 74.2
+    },
+    "7001293": {
+     "d": "THERMOCOUPLE KIT, HCT-5H & VCTM-2 25\"",
+     "mn": 2,
+     "mx": 3,
+     "oh": 0,
+     "u": 0.5,
+     "lp": 67.6
+    },
+    "7001294": {
+     "d": "THERMOCOUPLE & CABLE TIE KIT - HCT-5H",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 73.1
+    },
+    "7001306": {
+     "d": "SPRAY TUBE ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 3,
+     "lp": 58.9
+    },
+    "7001307": {
+     "d": "FILTER ASSEMBLY KIT WATER TANK",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 26.2
+    },
+    "7001309": {
+     "d": "SOLENOID VALVE ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 161
+    },
+    "7001311": {
+     "d": "CONVEYOR BELT ASSEMBLY 38/2 KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 144
+    },
+    "7001312": {
+     "d": "SPROCKET/BEARING ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 3,
+     "u": 0.083,
+     "lp": 29.5
+    },
+    "7001313": {
+     "d": "SPROCKET/RETAINER ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 48
+    },
+    "7001317": {
+     "d": "DISFUSR ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 29.5
+    },
+    "7001319": {
+     "d": "BRACKET, SWITCH SENSOR KIT",
+     "mn": 1,
+     "mx": 2,
+     "oh": 2,
+     "u": 0.167,
+     "lp": 141
+    },
+    "7001324": {
+     "d": "KNOB, 1/4 SHAFT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 19.7
+    },
+    "7001326": {
+     "d": "SPROCKET,25B16 1/2 BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 24
+    },
+    "7001328": {
+     "d": "SPROCKET,25B12 5/16 BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 3,
+     "lp": 27.3
+    },
+    "7001329": {
+     "d": "SPROCKET,25B20 1/2 BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 4,
+     "u": 0.083,
+     "lp": 24
+    },
+    "7001330": {
+     "d": "CHAIN, DRIVE,112 LINKS KIT",
+     "mn": 3,
+     "mx": 4,
+     "oh": 4,
+     "u": 0.667,
+     "lp": 44.7
+    },
+    "7001339": {
+     "d": "THERMOSTAT,HI-LIMIT KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.25,
+     "lp": 84
+    },
+    "7001340": {
+     "d": "VALVE,SOLENOID 24VAC KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7001348": {
+     "d": "SOLENOID VALVE ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 464
+    },
+    "7001349": {
+     "d": "REGULATOR ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "lp": 436
+    },
+    "7001351": {
+     "d": "SPROCKET REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 19.7
+    },
+    "7001372": {
+     "d": "VCT-2 RELAY BOARD KIT W/ POWER SWITCH",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 251
+    },
+    "7001375": {
+     "d": "DRIVE MOTOR KIT 120V/9",
+     "mn": 2,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.333,
+     "lp": 201
+    },
+    "7001376": {
+     "d": "DRIVE CHAIN REPLACEMENT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 60
+    },
+    "7001387": {
+     "d": "PCB ASSY KIT, 4070204",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 264
+    },
+    "7001406": {
+     "d": "ASSY, DR CHAIN TENSION KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 52.4
+    },
+    "7001409": {
+     "d": "DRIVE CHAIN KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 75.3
+    },
+    "7001418": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 126.53
+    },
+    "7001436": {
+     "d": "INTERLOCK BYPASS KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 22.9
+    },
+    "7001440": {
+     "d": "FAN REPLACEMENT KIT W BRACKET & GUARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 241
+    },
+    "7001448": {
+     "d": "MAIN BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 278
+    },
+    "7001511": {
+     "d": "CHAIN (106 LINKS) KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 39.3
+    },
+    "7001529": {
+     "d": "DRIVE CHAIN TENSIONER KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 5,
+     "u": 0.25,
+     "lp": 40.4
+    },
+    "7001530": {
+     "d": "MOTOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 738
+    },
+    "7001531": {
+     "d": "PUSH-ON KNOB KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 52.4
+    },
+    "7001534": {
+     "d": "TENSIONER ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 65.4
+    },
+    "7001536": {
+     "d": "CONVEYOR SPROCKET KIT (PACK OF 8)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 155
+    },
+    "7001537": {
+     "d": "DRIVE SPROCKET KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 5,
+     "u": 0.25,
+     "lp": 76.3
+    },
+    "7001538": {
+     "d": "COMPRESSION METER GEAR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 18.6
+    },
+    "7001548": {
+     "d": "DRIVE CHAIN KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "lp": 90.5
+    },
+    "7001571": {
+     "d": "CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 837
+    },
+    "7001576": {
+     "d": "UNIVERSAL PULSE CONTROLLER KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 234
+    },
+    "7001580": {
+     "d": "POWER SWITCH REPLACEMENT KIT (SEALED DPST)",
+     "mn": 2,
+     "mx": 3,
+     "oh": 2,
+     "u": 0.5,
+     "lp": 21.8
+    },
+    "7001595": {
+     "d": "DRIVE SPROCKET KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 18.6
+    },
+    "7001600": {
+     "d": "SLIDE RAIL KIT - 2PK",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 54.5
+    },
+    "7001601": {
+     "d": "DRIVE CHAIN TENSIONER KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 103.6
+    },
+    "7001625": {
+     "d": "KNOB-BALL KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 33.8
+    },
+    "7001648": {
+     "d": "SPROCKET, 25B16 5/16BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 17.5
+    },
+    "7001649": {
+     "d": "SPROCKET, 25B20 5/16BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 36
+    },
+    "7001652": {
+     "d": "SPROCKET 25B18 5/16BORE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 18.6
+    },
+    "7001653": {
+     "d": "SPROCKET, 25B22 5/16 KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 27.3
+    },
+    "7001658": {
+     "d": "TEMP CONTROL REPLACEMENT KIT WITH COVER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 468
+    },
+    "7001735": {
+     "d": "DAMPER, TEFLON KIT",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.25,
+     "lp": 19.7
+    },
+    "7001784": {
+     "d": "GUI MODULE ASSEMBLY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "u": 0.083,
+     "lp": 2186
+    },
+    "7001789": {
+     "d": "REED SWITCH ACTUATOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 111
+    },
+    "7001811": {
+     "d": "SAFETY VALVE ASSY KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 268
+    },
+    "7001812": {
+     "d": "THERMOCOUPLE W/ FITTING KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7001813": {
+     "d": "WATER LEVEL PROBE ( 3.5\" ) KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 128
+    },
+    "7001820": {
+     "d": "KIT, IMMERSION HEATER, 2000W",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 250
+    },
+    "7001824": {
+     "d": "WATER LEVEL CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 597
+    },
+    "7001897": {
+     "d": "KIT, DISPLAY BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 1338
+    },
+    "7001919": {
+     "d": "KIT, 6\" THERMOCOUPLE",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 56.7
+    },
+    "7001926": {
+     "d": "KIT, FLOW REGULATOR ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 263
+    },
+    "7001927": {
+     "d": "KIT, SOLENOID VALVE ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 545
+    },
+    "7001932": {
+     "d": "RAIL, SLIDE KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 112
+    },
+    "7001933": {
+     "d": "KIT, CONTROL BRD & SNUBBER BRD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 567
+    },
+    "7001954": {
+     "d": "GEARMOTOR KIT 230V 3RPM",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 229
+    },
+    "7001957": {
+     "d": "KIT, MAIN BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 664
+    },
+    "7001958": {
+     "d": "KIT, DISPLAY BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 470
+    },
+    "7001959": {
+     "d": "KIT, POWER SUPPLY BOARD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 250
+    },
+    "7001966": {
+     "d": "KIT, CONVEYOR BELT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 250
+    },
+    "7001969": {
+     "d": "KIT, DRIVE CHAIN",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 54.5
+    },
+    "7001977": {
+     "d": "KIT, MOTOR SPROCKET",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 52.4
+    },
+    "7002034": {
+     "d": "KIT, DRIVE CHAIN TENSIONER",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 74.2
+    },
+    "7002037": {
+     "d": "BLACK WAVY SILCN HOOK BELT (2PK)",
+     "mn": 5,
+     "mx": 6,
+     "oh": 1,
+     "u": 1,
+     "lp": 165
+    },
+    "7002055": {
+     "d": "KIT,SPRING COMPRESSION SETTING",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "pb": true,
+     "lp": 18.6
+    },
+    "7002098": {
+     "d": "KIT, CONTROL PANEL",
+     "mn": 1,
+     "mx": 2,
+     "oh": 1,
+     "u": 0.167,
+     "lp": 976
+    },
+    "7002155": {
+     "d": "LFT DRIVE CHAIN KIT (90 LINKS) (2150369)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 25.1
+    },
+    "7002187": {
+     "d": "GST-2H CONTROL BOARD KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 402
+    },
+    "7002310": {
+     "d": "CTRL BRD KIT FOR NOODLES RS-1000",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 564
+    },
+    "7002319": {
+     "d": "WATER REGULATOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 361
+    },
+    "7002330": {
+     "d": "TW-100 MAIN BRD RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 428
+    },
+    "7002331": {
+     "d": "TW-100 PWR BOARD RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 251
+    },
+    "7002332": {
+     "d": "TW-100 VAR BOARD RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 100.3
+    },
+    "7002333": {
+     "d": "KIT, THERMOSTAT 1/2 Disc Auto Reset",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 32.7
+    },
+    "7002334": {
+     "d": "TW-100 T-COUPLE RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 106.9
+    },
+    "7002335": {
+     "d": "TW-100 P BUTTON RPLCMNT KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 73.1
+    },
+    "7002365": {
+     "d": "PLAT CVR SHT VCTM-2 3-PK",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 77
+    },
+    "7002389": {
+     "d": "KIT, DRIVE MOTOR ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 491
+    },
+    "7002456": {
+     "d": "DRIVE MOTOR KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 614
+    },
+    "7002477": {
+     "d": "KIT, ASY-PCB, VCTM MINI",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 791
+    },
+    "7002576": {
+     "d": "KIT,IS-1000 Drain Valve",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 587
+    },
+    "7002577": {
+     "d": "IS-1000 Clean/Fill Valve",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 238
+    },
+    "7002582": {
+     "d": "IS-1000 STEAM VALVE, KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 331
+    },
+    "7002603": {
+     "d": "PRESSURE SWITCH & GAUGE IS-1000 GEN2 & 2.5",
+     "mn": 0,
+     "mx": 0,
+     "oh": 2,
+     "u": 0.083,
+     "lp": 476
+    },
+    "7002646": {
+     "d": "KIT, CONTROL BOARD, GST-2H",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 753
+    },
+    "7002692": {
+     "d": "KIT, TERMINAL BLOCK",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 87.2
+    },
+    "7002695": {
+     "d": "KIT, POWER CORD",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 102.5
+    },
+    "7002738": {
+     "d": "MAIN BOARD, KIT UCS-2000",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 764
+    },
+    "7002739": {
+     "d": "DISPLAY BOARD KIT UCS-2000",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 280
+    },
+    "7002740": {
+     "d": "POWER BOARD KIT UCS-2000",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "lp": 450
+    },
+    "7002753": {
+     "d": "SPROCKET KIT",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 84
+    },
+    "7002837": {
+     "d": "KIT, 0015181 MOTOR",
+     "mn": 2,
+     "mx": 3,
+     "oh": 1,
+     "u": 0.5,
+     "lp": 187
+    },
+    "7002853": {
+     "d": "SHEET, PLATEN CVR (PK OF 3)",
+     "mn": 0,
+     "mx": 0,
+     "oh": 0,
+     "pb": true,
+     "lp": 64
+    },
+    "7002899": {
+     "d": "KIT, PWR SUPPLY MODULE w/ SET VOLTAGE",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 174
+    },
+    "7002943": {
+     "d": "KIT, MAIN BOARD IS-1000 V2.5",
+     "mn": 0,
+     "mx": 0,
+     "oh": 1,
+     "u": 0.083,
+     "lp": 872
+    },
+    "7002977": {
+     "d": "KIT, IDLER SPROCKET ASSY",
+     "mn": 0,
+     "mx": 0,
+     "oh": 5,
+     "u": 0.083,
+     "lp": 145
+    },
+    "7010090": {
+     "d": "CONTROL BOARD DnB 9211044",
+     "mn": 2,
+     "mx": 2,
+     "oh": 0,
+     "u": 0.167,
+     "lp": 542
+    }
+   }
+  }
+ },
+ "orders": {
+  "Orlando-2026-10": {
+   "createdAt": "2026-10-28T21:09:40.742Z",
+   "id": "Orlando-2026-10",
+   "lines": {
+    "4030355": {
+     "d": "THERMOSTAT, 122F-600F ADJUSTABLE",
+     "qty": 2
+    },
+    "7001031": {
+     "d": "CTRL HSG PROBE KIT",
+     "qty": 1
+    },
+    "7001041": {
+     "d": "DRIVE MOTOR KIT",
+     "qty": 2
+    },
+    "7001293": {
+     "d": "THERMOCOUPLE KIT, HCT-5H & VCTM-2 25\"",
+     "qty": 3
+    },
+    "7001339": {
+     "d": "THERMOSTAT,HI-LIMIT KIT",
+     "qty": 1
+    },
+    "7001375": {
+     "d": "DRIVE MOTOR KIT 120V/9",
+     "qty": 1
+    },
+    "7002037": {
+     "d": "BLACK WAVY SILCN HOOK BELT (2PK)",
+     "qty": 3
+    },
+    "7002837": {
+     "d": "KIT, 0015181 MOTOR",
+     "qty": 2
+    },
+    "7002899": {
+     "d": "KIT, PWR SUPPLY MODULE w/ SET VOLTAGE",
+     "qty": 2
+    },
+    "7010090": {
+     "d": "CONTROL BOARD DnB 9211044",
+     "qty": 2
+    }
+   },
+   "month": "2026-10",
+   "status": "draft",
+   "truck": "Orlando"
+  }
+ },
+ "log": [
+  {
+   "at": "2026-11-17T18:00:00Z",
+   "truck": "Orlando",
+   "kind": "returned",
+   "part": "All 130 pull-back parts",
+   "qty": 253,
+   "by": "Claude",
+   "note": "Pull-back parts returned from the Orlando truck."
+  },
+  {
+   "at": "2026-12-08T19:45:00Z",
+   "truck": "Chicago",
+   "kind": "count",
+   "part": "Full truck count",
+   "qty": 167,
+   "by": "Claude",
+   "note": "All on-hand counts set from the 12/8/2026 inventory report."
+  },
+  {
+   "at": "2026-12-08T19:45:00Z",
+   "truck": "Philadelphia",
+   "kind": "count",
+   "part": "Full truck count",
+   "qty": 74,
+   "by": "Claude",
+   "note": "All on-hand counts set from the 12/8/2026 inventory report."
+  },
+  {
+   "at": "2026-12-08T19:45:00Z",
+   "truck": "Orlando",
+   "kind": "count",
+   "part": "Full truck count",
+   "qty": 156,
+   "by": "Claude",
+   "note": "All on-hand counts set from the 12/8/2026 inventory report."
+  }
+ ]
+}
